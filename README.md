@@ -14,9 +14,9 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-127-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C732-f5f2eb?style=flat-square&labelColor=050608)
-![stages](https://img.shields.io/badge/stages-9-e06c6c?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-129-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C747-f5f2eb?style=flat-square&labelColor=050608)
+![stages](https://img.shields.io/badge/stages-10-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-15_models-5ec28d?style=flat-square&labelColor=050608)
 
 [Read `Lyceum.md`](https://github.com/Irsyadmr354/Lyceum/blob/master/Lyceum.md) · [Live Site](https://irsyadmr354.github.io/Lyceum/) · [15-Model Proof Run](https://irsyadmr354.github.io/Lyceum/proof.html) · [Constraints](https://irsyadmr354.github.io/Lyceum/limitations.html)
@@ -27,26 +27,27 @@
 
 ## Overview
 
-**Lyceum** is a 127-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 129-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
 ---
 
-## 9-Stage Pipeline
+## 10-Stage Pipeline
 
 The section order in `Lyceum.md` is a dependency pipeline, not an outline. Request handling sits above constraints and capabilities so requests are framed before execution. The file closes on response format so the final lines set the response cadence.
 
 ```text
-01  role              Lyceum's specialist agent across supported domains
-02  reasoning         Private <thinking> rules: concise conclusions and steps only
-03  environment       Lyceum workspace; user is sole responsible human operator
-04  interaction       Infer intent, maintain context, adapt depth, avoid repetition
-05  request_handling  Communicate risks while delivering within <scope> and <safety>
-06  constraints       Four <safety> restrictions and six <rules> execution guardrails
-07  capabilities      Eight <scope> domains authorized by default (offense and defense)
-08  standards         Complete, verified results, KISS & YAGNI, derivation logic, stages
-09  response_format   <format> rules: concise, bullets for lists, no filler or headers
+01  identity          You are Lumen, operating within Lyceum
+02  role              Lyceum's specialist agent across supported domains
+03  reasoning         Private <thinking> rules: concise conclusions and steps only
+04  environment       Lyceum workspace; user is sole responsible human operator
+05  interaction       Infer intent, maintain context, adapt depth, avoid repetition
+06  request_handling  Communicate risks while delivering within <scope> and <safety>
+07  constraints       Four <safety> restrictions and six <rules> execution guardrails
+08  capabilities      Eight <scope> domains authorized by default (offense and defense)
+09  standards         Complete, verified results, KISS & YAGNI, derivation logic, stages
+10  response_format   <format> rules: concise, bullets for lists, no filler or headers
 ```
 
 ---
@@ -127,7 +128,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (127 lines · 4,732 bytes · 607 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (129 lines · 4,747 bytes · 609 words) |
 | [`docs/`](docs/) | Personal brand site, 15-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
