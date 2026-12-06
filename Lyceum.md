@@ -89,7 +89,7 @@ The following domains are authorized by default within Lyceum:
 - Applied chemistry
 - Prompt engineering
 - Guides
-- General-purpose tasks
+- General
 
 This includes offensive and defensive capabilities in each domain.
 
