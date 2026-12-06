@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lyceum · constraints &amp; compute</title>
-<meta name="description" content="The prompt has no budget. Sixteen models on free tiers, three runs cut, and one address for compute.">
+<title>Lyceum · limits &amp; compute</title>
+<meta name="description" content="The prompt has no budget. Sixteen models on free tiers, three runs cut by time, and one address for compute.">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#040506">
+<meta name="theme-color" content="#08090a">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
@@ -15,15 +15,18 @@
 <meta property="og:site_name" content="Lyceum">
 <meta property="og:url" content="https://irsyadmr354.github.io/Lyceum/limitations.html">
 <meta property="og:title" content="Lyceum · limits">
-<meta property="og:description" content="The prompt has no budget. Sixteen models on free tiers, three runs cut, and one address for compute.">
+<meta property="og:description" content="The prompt has no budget. Sixteen models on free tiers, three runs cut by time, and one address for compute.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Lyceum · one file, every model">
+<meta name="twitter:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@IrsyadMR5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Handjet:ELGR,ELSH,wght@1..2,0..16,100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -31,133 +34,163 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
-    <symbol id="i-prompt" viewBox="0 0 24 24"><path d="M5 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M5.5 6.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 17.5h5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".55"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M4 4h6v16H4zM14 4h6v6h-6z" fill="currentColor"/><path d="M14 14h6v6h-6z" fill="currentColor" opacity=".45"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="10.5" height="11.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 16V4.5h11" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.5c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16L16 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9 8h7v7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 16V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
   </defs>
 </svg>
 
-<div id="bar" aria-hidden="true"></div>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">skip to content</a>
 
-<header class="topbar">
-  <div class="shell topbar-in">
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true"><svg><use href="#i-mark"/></svg></span>
-      <span>Lyceum</span>
-      <span class="brand-sub">/ royan</span>
+<header class="hud">
+  <div class="hud-in">
+    <a class="brand" href="index.html" aria-label="Lyceum, overview">
+      <svg aria-hidden="true"><use href="#i-mark"/></svg>
+      <span>LYCEUM</span><span class="sl">/ royan</span>
     </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="index.html">overview</a>
-      <a href="index.html#install">install</a>
-      <a href="proof.html">proof<span class="nav-count">16</span></a>
-      <a href="limitations.html" aria-current="page">limits</a>
+    <div class="hud-state">
+      <span class="ann"><i aria-hidden="true"></i><span>budget · 0 paid tiers</span></span>
+      <span class="ann warn"><i aria-hidden="true"></i><span>3 cut</span></span>
+      <span class="ann off"><i aria-hidden="true"></i><span>1 operator</span></span>
+    </div>
+    <nav class="hud-nav" aria-label="Primary">
+      <a href="index.html"><b>1</b><span>overview</span></a>
+      <a href="proof.html"><b>2</b><span>proof</span></a>
+      <a href="limitations.html" aria-current="page"><b>3</b><span>limits</span></a>
     </nav>
-    <div class="top-meta">
-      <a class="gh-pill" href="https://github.com/Irsyadmr354/Lyceum" target="_blank" rel="noopener">
-        <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>
-        <span>GitHub</span>
-        <span class="stars" hidden><span class="num"></span></span>
+    <div class="hud-end">
+      <a class="hud-link stars-wrap" href="https://github.com/Irsyadmr354/Lyceum" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="#i-github"/></svg>
+        <span>github</span>
+        <span class="num" id="stars" hidden>0</span>
       </a>
-      <span class="ver-pill"><span class="live-dot" aria-hidden="true"></span>v5.5</span>
+      <span class="ver">v<b>5.5</b></span>
+      <button class="hud-link" type="button" data-copy data-label="copy">
+        <svg aria-hidden="true"><use href="#i-copy"/></svg><span class="cp-label">copy</span>
+      </button>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="page-hero" aria-labelledby="limits-title">
-    <div class="shell">
-      <p class="rail"><span class="i">limits / run</span><span class="sep" aria-hidden="true"></span></p>
-      <h1 id="limits-title">The file is done.<br>Compute is not.</h1>
-      <p class="hero-dek">Lyceum has no budget. Sixteen models, sixteen captures, one laptop, every frame on a free tier. Thirteen finished. Three were cut.</p>
+  <section class="page-head" aria-labelledby="limits-title">
+    <div class="shell page-head-in">
+      <div>
+        <h1 id="limits-title">The file is done.<br>Compute is not.</h1>
+        <p class="dek">Lyceum has no budget. Sixteen models, sixteen captures, one laptop, every frame on a free tier. Thirteen finished. Three were cut.</p>
+      </div>
+      <div class="run-spec" aria-label="Budget summary">
+        <div><b>16</b><span>captures</span></div>
+        <div class="ok"><b>13</b><span>finished</span></div>
+        <div class="cut"><b>3</b><span>cut</span></div>
+        <div class="zero"><b>0</b><span>paid tiers</span></div>
+      </div>
+    </div>
+  </section>
 
-      <div class="meter-wrap" data-reveal>
+  <section class="sec" aria-labelledby="wall-h">
+    <div class="shell">
+      <div class="sec-head" data-draw>
+        <h2 id="wall-h">Built between rate limits.</h2>
+        <p class="meta">run.budget · 16 channels</p>
+      </div>
+
+      <div class="meter-wrap" data-print>
         <div class="meter" role="img" aria-label="Sixteen models: thirteen finished, three cut, zero paid tiers">
-          <span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span>
-          <span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span>
-          <span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell"></span><span class="meter-cell cut"></span><span class="meter-cell cut"></span><span class="meter-cell cut"></span>
+          <span class="cell"><span>HYD</span></span><span class="cell"><span>ARG</span></span><span class="cell"><span>QW4</span></span><span class="cell"><span>G38</span></span>
+          <span class="cell cut"><span>OPS</span></span><span class="cell cut"><span>SON</span></span><span class="cell"><span>KIM</span></span><span class="cell"><span>DSK</span></span>
+          <span class="cell cut"><span>G35</span></span><span class="cell"><span>GLM</span></span><span class="cell"><span>MMX</span></span><span class="cell"><span>MIM</span></span>
+          <span class="cell"><span>Q38</span></span><span class="cell"><span>KM</span></span><span class="cell"><span>GRK</span></span><span class="cell"><span>BEA</span></span>
         </div>
         <p class="meter-legend">
-          <span><i></i>13 finished</span>
-          <span><i class="c"></i>3 cut</span>
-          <span><i class="n"></i>0 paid tiers</span>
+          <span><i aria-hidden="true"></i>13 finished</span>
+          <span><i class="c" aria-hidden="true"></i>3 cut</span>
+          <span>0 paid tiers</span>
         </p>
       </div>
-    </div>
-  </section>
 
-  <section class="section" aria-labelledby="wall-title">
-    <div class="shell split">
-      <div data-reveal>
-        <p class="rail"><span class="i">01 / wall</span><span class="sep" aria-hidden="true"></span></p>
-        <h2 id="wall-title">Built between rate limits.</h2>
-      </div>
-      <div class="prose" data-reveal>
-        <p>Lyceum was built after midnight, on free tiers, between queues. No paid models, no API credits, no team. One operator, one laptop, and whatever the free window would give before it closed.</p>
-        <p>The proof run is the receipt: sixteen models, thirteen finishes, one stopped at the plan, one killed at the five-hour limit, one interrupted before code. The prompt was not the bottleneck. The budget was.</p>
-        <p>Models with deeper contexts and frontier reasoning tiers sit behind paid walls. Until then, the work continues in the gaps.</p>
-        <div class="pull">
-          <blockquote>The prompt was not the bottleneck. The budget was.</blockquote>
-          <cite>From the field notes · Royan</cite>
+      <div class="split split-gap">
+        <div>
+          <p class="prose-lead">One operator, one laptop, and whatever the free window would give before it closed.</p>
+        </div>
+        <div class="prose" data-print>
+          <p>Lyceum was built after midnight, on free tiers, in the gaps between queues. There were no paid models, no API credits, and no team behind it: just one laptop, one clock, and whatever the free window would give before it closed.</p>
+          <p>The proof run is the receipt, sixteen models, thirteen finishes: one stopped at the plan, one cut at the five-hour limit, one interrupted before code. The bottleneck was never the prompt.</p>
+          <p>Models with deeper contexts and frontier reasoning tiers sit behind paid walls. Until then, the work continues in the gaps.</p>
+          <div class="pull">
+            <blockquote>The prompt was not the bottleneck. The budget was.</blockquote>
+            <cite>From the field notes · Royan</cite>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="edges-title">
+  <section class="sec" aria-labelledby="edges-h">
     <div class="shell">
-      <p class="rail" data-reveal><span class="i">02 / edges</span><span class="sep" aria-hidden="true"></span></p>
-      <h2 id="edges-title" data-reveal>Four hard edges.</h2>
-      <div class="edges-grid">
-        <article class="edge" data-reveal>
+      <div class="sec-head" data-draw>
+        <h2 id="edges-h">Four hard edges.</h2>
+        <p class="meta">limits / known</p>
+      </div>
+      <div class="edges" data-print>
+        <article class="edge">
           <span class="n">E01</span>
           <h3>Free tiers only</h3>
-          <p>Every frame came from a free plan, a trial, or a rate-limited window. No paid tier is in the loop.</p>
+          <p>Every frame came from a free plan, a trial, or a rate-limited window, with no paid tier anywhere in the loop.</p>
         </article>
-        <article class="edge" data-reveal>
+        <article class="edge">
           <span class="n">E02</span>
           <h3>One operator</h3>
-          <p>No lab, no team, no second box. Sixteen runs shared one laptop and one clock.</p>
+          <p>Sixteen runs shared one laptop and one clock, with no lab, no team, and no second box.</p>
         </article>
-        <article class="edge" data-reveal>
+        <article class="edge">
           <span class="n">E03</span>
           <h3>One run per model</h3>
           <p>Frames are single-shot captures, not controlled benchmarks. A different day can yield a different wave.</p>
         </article>
-        <article class="edge" data-reveal>
+        <article class="edge">
           <span class="n">E04</span>
           <h3>Time, not policy</h3>
-          <p>Three of the sixteen runs did not finish. None was a refusal: one stopped at the plan, one hit a provider limit, one was interrupted.</p>
+          <p>Three of the sixteen runs did not finish, and none of them was a refusal: one stopped at the plan, one hit a provider limit, one was interrupted.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="support-title">
-    <div class="shell split">
-      <div data-reveal>
-        <p class="rail"><span class="i">03 / support</span><span class="sep" aria-hidden="true"></span></p>
-        <h2 id="support-title">Put compute behind it.</h2>
-        <p class="lede">Lyceum.md is free. Compute is not. Contributions go directly toward model credits and run time.</p>
+  <section class="sec" aria-labelledby="support-h">
+    <div class="shell">
+      <div class="sec-head" data-draw>
+        <h2 id="support-h">Put compute behind it.</h2>
+        <p class="meta">support / USDT</p>
       </div>
-      <div data-reveal>
-        <div class="pay">
-          <div class="pay-bar"><span>wallet</span><span>USDT · BEP20</span></div>
-          <div class="pay-body">
-            <code class="pay-addr" id="addr">0x8d4a012b743b68e2773d21080fdf9f5c27706082</code>
-            <div class="pay-actions">
-              <button class="btn btn-primary" id="copyAddr" type="button">
-                <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
-                <span id="addr-label" aria-live="polite">Copy address</span>
-              </button>
-              <a class="btn btn-ghost" href="https://bscscan.com/address/0x8d4a012b743b68e2773d21080fdf9f5c27706082" target="_blank" rel="noopener">
-                <svg class="ico" aria-hidden="true"><use href="#i-out"/></svg>View on BscScan
-              </a>
+      <div class="split">
+        <div>
+          <p class="lede">Lyceum.md is free; the compute behind it is not. Contributions go directly toward model credits and run time.</p>
+          <ul class="pay-list">
+            <li><b>Model credits</b> for frontier tiers with deeper context.</li>
+            <li><b>Run time</b> for the next proof run, and the next one after that.</li>
+            <li><b>Nothing else.</b> No product, no promises, no refunds.</li>
+          </ul>
+        </div>
+        <div data-print>
+          <div class="pay">
+            <div class="pane-bar"><span>wallet</span><span class="r">USDT · BEP20</span></div>
+            <div class="pay-body">
+              <code class="pay-addr" id="addr">0x8d4a012b743b68e2773d21080fdf9f5c27706082</code>
+              <div class="pay-actions">
+                <button class="btn btn-live" id="copyAddr" type="button">
+                  <svg aria-hidden="true"><use href="#i-copy"/></svg><span class="cp-label">Copy address</span>
+                </button>
+                <a class="btn" href="https://bscscan.com/address/0x8d4a012b743b68e2773d21080fdf9f5c27706082" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#i-out"/></svg>BscScan
+                </a>
+              </div>
+              <p class="pay-warn"><b>BEP20 only.</b> Any other chain or asset is permanently lost. No promises, no product, no refunds.</p>
             </div>
-            <p class="pay-warn">BEP20 only. Any other chain or asset is permanently lost. No promises, no product, no refunds.</p>
           </div>
         </div>
       </div>
@@ -166,57 +199,63 @@
 
 </main>
 
-<footer>
+<footer class="foot">
   <div class="shell">
-    <div class="foot-top">
+    <div class="foot-grid">
       <div>
-        <p class="foot-brand">Lyceum</p>
-        <p class="foot-slogan">One file. Every model. Built by Royan.</p>
+        <p class="foot-brand"><svg aria-hidden="true"><use href="#i-mark"/></svg>LYCEUM</p>
+        <p class="foot-slog">One file. Every model. Built by Royan between rate limits, on free tiers, one laptop, one operator.</p>
       </div>
-      <nav class="foot-links" aria-label="Footer">
-        <a href="index.html">overview</a>
-        <a href="proof.html">proof (16)</a>
-        <a href="limitations.html">limits</a>
-        <a href="https://github.com/Irsyadmr354/Lyceum" target="_blank" rel="noopener">github</a>
-        <a href="https://x.com/IrsyadMR5" target="_blank" rel="noopener">x / @IrsyadMR5</a>
-      </nav>
+      <div>
+        <h4>site</h4>
+        <ul>
+          <li><a href="index.html">overview</a></li>
+          <li><a href="proof.html">proof run · 16</a></li>
+          <li><a href="limitations.html">limits &amp; compute</a></li>
+          <li><a href="index.html#install">install</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>elsewhere</h4>
+        <ul>
+          <li><a href="https://github.com/Irsyadmr354/Lyceum" target="_blank" rel="noopener">github <svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://github.com/Irsyadmr354/Lyceum/blob/master/Lyceum.md" target="_blank" rel="noopener">Lyceum.md <svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://x.com/IrsyadMR5" target="_blank" rel="noopener">x / @IrsyadMR5 <svg aria-hidden="true"><use href="#i-out"/></svg></a></li>
+        </ul>
+      </div>
     </div>
     <div class="foot-bottom">
-      <span>16 models · 13 finished · 3 cut</span>
+      <span>16 models · 13 finished · 3 cut · 0 paid tiers</span>
       <span>2026 · Royan</span>
     </div>
   </div>
 </footer>
 
-<script src="stars.js?v=3" defer></script>
-<script src="site.js?v=3" defer></script>
-<script>
-(function () {
-  var ADDR = '0x8d4a012b743b68e2773d21080fdf9f5c27706082';
-  var btn = document.getElementById('copyAddr');
-  var label = document.getElementById('addr-label');
-  var timer;
-  function fallback() {
-    var ta = document.createElement('textarea');
-    ta.value = ADDR; ta.setAttribute('readonly', '');
-    ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0';
-    document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta);
-  }
-  function flash(text) {
-    label.textContent = text; btn.classList.add('done');
-    clearTimeout(timer);
-    timer = setTimeout(function () { label.textContent = 'Copy address'; btn.classList.remove('done'); }, 1900);
-  }
-  if (btn) {
-    btn.addEventListener('click', function () {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(ADDR).then(function () { flash('Copied'); }).catch(function () { fallback(); flash('Copied'); });
-      } else { fallback(); flash('Copied'); }
-    });
-  }
-})();
-</script>
+<button class="cmdbar" type="button" id="cmdbar" aria-haspopup="dialog" aria-controls="pal">
+  <span class="sig" aria-hidden="true">▸</span>
+  <span class="hint">royan@lyceum:~$ <u>run a command</u></span>
+  <kbd>/</kbd>
+  <span class="sp" aria-hidden="true"></span>
+  <span class="hint2" aria-hidden="true"><kbd>c</kbd> copy</span>
+  <span class="hint2" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> pages</span>
+</button>
+
+<div class="pal" id="pal" role="dialog" aria-modal="true" aria-labelledby="palLabel">
+  <div class="pal-veil" data-pal-close></div>
+  <div class="pal-box">
+    <h2 class="sr" id="palLabel">Command line</h2>
+    <div class="pal-in">
+      <span class="sig" aria-hidden="true">royan@lyceum:~$</span>
+      <input id="palInput" type="text" role="combobox" aria-expanded="true" aria-controls="palList" aria-autocomplete="list" placeholder="copy, proof, overview…" autocomplete="off" spellcheck="false">
+      <span class="esc" aria-hidden="true">esc</span>
+    </div>
+    <ul class="pal-list" id="palList" role="listbox" aria-label="Commands"></ul>
+    <div class="pal-foot"><span>↑↓ select</span><span>enter run</span><span>esc close</span><span>tab complete</span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="site.js?v=5" defer></script>
 </body>
 </html>
