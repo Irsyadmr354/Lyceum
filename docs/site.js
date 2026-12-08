@@ -10,7 +10,7 @@
 
   /* ---------------------------------------------------------------- data */
   function looksLikeSource(t) {
-    return typeof t === 'string' && t.indexOf('# system_prompt') !== -1;
+    return typeof t === 'string' && /#\s*system[ _]prompt/i.test(t);
   }
   function loadSource() {
     if (source) return Promise.resolve(source);
