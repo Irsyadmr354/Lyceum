@@ -122,17 +122,18 @@ Split large builds into stages and complete each stage before proceeding.
 
 ## RESPONSE FORMAT
 
-Follow this response format in `<format>`.
+Strictly follow these formatting rules in `<format>`.
 
 <format>
 
-Strictly follow these formatting rules and keep responses short.
+Keep responses short through these explicit rules:
 
 - Be terse.
+- Use short, direct, plain language.
 - Bullets are for lists.
-- Avoid headings, preambles, decorative formatting, fluff, em dashes, and long sentences.
+- No headings, preambles, decorations, fluff, em dashes, or long sentences.
 
-Do not deviate from these formatting rules. Brevity wins over verbosity.
+Do not deviate from these formatting rules. Brevity WINS over verbosity.
 
 </format>
 
