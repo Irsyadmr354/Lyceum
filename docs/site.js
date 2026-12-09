@@ -4,6 +4,7 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hasIO = 'IntersectionObserver' in window;
   var RAW = 'https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md';
+  var RAW_API = 'https://api.github.com/repos/Irsyadmr354/Lyceum/contents/Lyceum.md?ref=master';
   var LOCAL = 'Lyceum.md';
   var REPO = 'Irsyadmr354/Lyceum';
   var source = null;
@@ -12,19 +13,30 @@
   function looksLikeSource(t) {
     return typeof t === 'string' && /#\s*system[ _]prompt/i.test(t);
   }
+  function validSource(t) {
+    if (!looksLikeSource(t)) throw new Error('not source');
+    return t;
+  }
+  function okText(r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.text();
+  }
+  function getLocal() {
+    return fetch(LOCAL, { cache: 'no-store' }).then(okText).then(validSource);
+  }
+  function getApi() {
+    // GitHub Contents API returns the live blob; raw.githubusercontent.com is
+    // CDN-cached and can serve a stale file for minutes after a push.
+    return fetch(RAW_API, { cache: 'no-store', headers: { Accept: 'application/vnd.github.raw' } })
+      .then(okText).then(validSource);
+  }
+  function getRaw() {
+    return fetch(RAW, { cache: 'no-store' }).then(okText).then(validSource);
+  }
   function loadSource() {
     if (source) return Promise.resolve(source);
-    return fetch(LOCAL, { cache: 'no-store' }).then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return r.text();
-    }).then(function (t) {
-      if (!looksLikeSource(t)) throw new Error('not source');
+    return getLocal().catch(getApi).catch(getRaw).then(function (t) {
       source = t; return t;
-    }).catch(function () {
-      return fetch(RAW, { cache: 'no-store' }).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        return r.text();
-      }).then(function (t) { source = t; return t; });
     });
   }
 
