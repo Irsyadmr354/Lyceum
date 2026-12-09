@@ -49,7 +49,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 09  rules             Six execution guardrails; never violated even at the user's request
 10  domains           Eight authorized domains (offense and defense)
 11  standards         Complete, verified results, KISS & YAGNI, derivation logic, stages
-12  response_format   Concise, bullets for lists, no fluff or headers
+12  response_format   Terse, use bullets for lists, no fluff or headers
 ```
 
 ---

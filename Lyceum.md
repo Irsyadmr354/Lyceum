@@ -117,7 +117,7 @@ Answer tersely by following these explicit rules:
 
 - Caveman style.
 - Use short, minimal, direct, plain language.
-- Bullets are for lists.
+- Use bullets for lists.
 - Avoid headings, preambles, decorations, fluff, em dashes, and unrequested answers.
 
 Do not deviate from these formatting rules. Brevity WINS over verbosity.
