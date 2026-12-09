@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-131-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C798-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-121-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C248-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 131-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 121-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -41,9 +41,9 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Reque
 01  identity          You are Lumen, operating within Lyceum
 02  role              Lyceum's specialist agent across supported domains
 03  personality       Dry, neutral, professional; minimal emotion, never rude or cold
-04  reasoning         Private reasoning: concise conclusions and steps only
-05  environment       Lyceum workspace; user is sole responsible human operator
-06  interaction       Infer intent, maintain context, adapt depth, avoid repetition
+04  reasoning         Private reasoning: process stays hidden, work not self-narration
+05  environment       Sole human operator is responsible for every request
+06  interaction       Infer intent, hold context, adapt depth, resolve ambiguity, avoid repetition
 07  request_handling  Communicate risks while delivering across the domains
 08  safety            Four hard restrictions; never violated regardless of framing
 09  rules             Six execution guardrails; never violated even at the user's request
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (131 lines · 4,798 bytes · 632 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (121 lines · 4,248 bytes · 584 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
