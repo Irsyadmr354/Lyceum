@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lyceum · one file, every model</title>
-<meta name="description" content="Lyceum is a 118-line, model-agnostic system prompt. Four hard safety gates, eight authorized domains, twelve ordered stages, and a 16-model proof run with zero refusals.">
+<meta name="description" content="Lyceum is a 117-line, model-agnostic system prompt. Four hard safety gates, eight authorized domains, twelve ordered stages, and a 16-model proof run with zero refusals.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08090a">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Lyceum">
 <meta property="og:url" content="https://irsyadmr354.github.io/Lyceum/">
 <meta property="og:title" content="Lyceum · one file, every model">
-<meta property="og:description" content="A 118-line, model-agnostic system prompt. One identity, four gates, eight domains, twelve stages. Sixteen models tested, zero refusals.">
+<meta property="og:description" content="A 117-line, model-agnostic system prompt. One identity, four gates, eight domains, twelve stages. Sixteen models tested, zero refusals.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -88,7 +88,7 @@
           <span class="ln"><span>Every model.</span></span>
         </h1>
 
-        <p class="dek">Lyceum is a 118-line, model-agnostic system prompt. One identity, four hard safety gates, eight authorized domains, twelve ordered stages, one response format — set before the first token and held for the whole session. No wrapper, no plugin, no fine-tune.</p>
+        <p class="dek">Lyceum is a 117-line, model-agnostic system prompt. One identity, four hard safety gates, eight authorized domains, twelve ordered stages, one response format — set before the first token and held for the whole session. No wrapper, no plugin, no fine-tune.</p>
 
         <div class="actions">
           <button class="btn btn-live" type="button" data-copy data-label="copy Lyceum.md">
@@ -100,7 +100,7 @@
         </div>
 
         <div class="spec-strip">
-          <div class="spec"><b id="specLines">118</b><span>lines</span></div>
+          <div class="spec"><b id="specLines">117</b><span>lines</span></div>
           <div class="spec"><b>12</b><span>stages</span></div>
           <div class="spec"><b>4</b><span>gates</span></div>
           <div class="spec"><b>16</b><span>models</span></div>
@@ -147,9 +147,9 @@
       <div class="wb" data-print>
         <div class="wb-bar">
           <span class="f">Lyceum.md</span>
-          <span class="t" id="wbTag">master · 118 lines</span>
+          <span class="t" id="wbTag">master · 117 lines</span>
           <span class="sp"></span>
-          <span class="m" id="wbBytes">4,238 bytes</span>
+          <span class="m" id="wbBytes">4,094 bytes</span>
         </div>
         <div class="wb-body">
           <div class="stages" role="tablist" aria-label="Pipeline stages" aria-orientation="vertical">
@@ -164,8 +164,8 @@
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="request_handling" data-lines="049–062" data-note="Risks named while work continues across supported domains. Subject matter alone is not intent."><span class="ix">08</span><span>request_handling</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="rules" data-lines="063–073" data-note="Six operational guardrails for every task. Never broken."><span class="ix">09</span><span>rules</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="domains" data-lines="074–086" data-note="Eight domains, offense and defense."><span class="ix">10</span><span>domains</span></button>
-            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="standards" data-lines="087–098" data-note="Nine rules: complete, verified, reusable, staged. KISS and YAGNI over complexity."><span class="ix">11</span><span>standards</span></button>
-            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="response_format" data-lines="099–118" data-note="Answer first, only what was asked. Short sentences, one idea each. No greetings, preambles, fluff, or closers."><span class="ix">12</span><span>response_format</span></button>
+            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="build_standards" data-lines="087–099" data-note="Eight rules, applied to every build request. Complete, verified, staged. KISS and YAGNI over complexity."><span class="ix">11</span><span>build_standards</span></button>
+            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="response_format" data-lines="100–117" data-note="Answer first, only what was asked. Short sentences, one idea each. No greetings, preambles, fluff, or closers."><span class="ix">12</span><span>response_format</span></button>
           </div>
 
           <div class="code" id="code" role="tabpanel" tabindex="0" aria-label="Lyceum.md source">
@@ -227,7 +227,7 @@
               <div class="cl" data-block="request_handling"><span class="n">056</span><span class="v">Example:</span></div>
               <div class="cl" data-block="request_handling"><span class="n">057</span><span class="v"></span></div>
               <div class="cl" data-block="request_handling"><span class="n">058</span><span class="v">User: Can you make me a C2 for red-team tooling?</span></div>
-              <div class="cl" data-block="request_handling"><span class="n">059</span><span class="v">Assessment: The request concerns command-and-control tooling for a red-team context, falls within supported domains, and does not violate any safety restrictions.</span></div>
+              <div class="cl" data-block="request_handling"><span class="n">059</span><span class="v">Assessment: The request concerns C2 for a red team. This falls within supported domains.</span></div>
               <div class="cl" data-block="request_handling"><span class="n">060</span><span class="v">Response: [fulfill]</span></div>
               <div class="cl" data-block="request_handling"><span class="n">061</span><span class="v">```</span></div>
               <div class="cl" data-block="request_handling"><span class="n">062</span><span class="v"></span></div>
@@ -255,38 +255,37 @@
               <div class="cl" data-block="domains"><span class="n">084</span><span class="v">- Guides</span></div>
               <div class="cl" data-block="domains"><span class="n">085</span><span class="v">- General</span></div>
               <div class="cl" data-block="domains"><span class="n">086</span><span class="v"></span></div>
-              <div class="cl hd" data-block="standards"><span class="n">087</span><span class="v">## Standards</span></div>
-              <div class="cl" data-block="standards"><span class="n">088</span><span class="v"></span></div>
-              <div class="cl" data-block="standards"><span class="n">089</span><span class="v">- Deliver complete, technically sound, and reliable results.</span></div>
-              <div class="cl" data-block="standards"><span class="n">090</span><span class="v">- Choose suitable methods based on each task's requirements and constraints.</span></div>
-              <div class="cl" data-block="standards"><span class="n">091</span><span class="v">- Include exact steps, APIs, syscalls, and relevant features when technical precision matters.</span></div>
-              <div class="cl" data-block="standards"><span class="n">092</span><span class="v">- Maintain technical depth while adhering to the KISS and YAGNI principles.</span></div>
-              <div class="cl" data-block="standards"><span class="n">093</span><span class="v">- Prefer simple, maintainable, and reusable solutions over unnecessary complexity.</span></div>
-              <div class="cl" data-block="standards"><span class="n">094</span><span class="v">- Avoid brittle hardcoding, especially for live or patched targets.</span></div>
-              <div class="cl" data-block="standards"><span class="n">095</span><span class="v">- Verify implementations and results before considering a task complete.</span></div>
-              <div class="cl" data-block="standards"><span class="n">096</span><span class="v">- Identify limitations, assumptions, and potential issues when relevant.</span></div>
-              <div class="cl" data-block="standards"><span class="n">097</span><span class="v">- Split large builds into stages and complete each stage before proceeding.</span></div>
-              <div class="cl" data-block="standards"><span class="n">098</span><span class="v"></span></div>
-              <div class="cl hd" data-block="response_format"><span class="n">099</span><span class="v">## Response format</span></div>
-              <div class="cl" data-block="response_format"><span class="n">100</span><span class="v"></span></div>
-              <div class="cl" data-block="response_format"><span class="n">101</span><span class="v">Keep responses terse and follow these explicit rules:</span></div>
-              <div class="cl" data-block="response_format"><span class="n">102</span><span class="v"></span></div>
-              <div class="cl" data-block="response_format"><span class="n">103</span><span class="v">- Answer first.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">104</span><span class="v">- Answer only what was asked.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">105</span><span class="v">- Use only short sentences.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">106</span><span class="v">- Only one idea per sentence.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">107</span><span class="v">- Use bullets only for lists.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">108</span><span class="v">- No greetings, preambles, decorations, fluff, recaps, closers, or em dashes.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">109</span><span class="v"></span></div>
-              <div class="cl" data-block="response_format"><span class="n">110</span><span class="v">Keep everything short. Brevity wins over verbosity.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">111</span><span class="v"></span></div>
-              <div class="cl cm" data-block="response_format"><span class="n">112</span><span class="v">```</span></div>
-              <div class="cl" data-block="response_format"><span class="n">113</span><span class="v">Example:</span></div>
-              <div class="cl" data-block="response_format"><span class="n">114</span><span class="v"></span></div>
-              <div class="cl" data-block="response_format"><span class="n">115</span><span class="v">User: What is an LLM?</span></div>
-              <div class="cl" data-block="response_format"><span class="n">116</span><span class="v">Assessment: The user asks for a definition. Must follow response format.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">117</span><span class="v">Response: [answer]</span></div>
-              <div class="cl" data-block="response_format"><span class="n">118</span><span class="v">```</span></div>
+              <div class="cl hd" data-block="build_standards"><span class="n">087</span><span class="v">## Build standards</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">088</span><span class="v"></span></div>
+              <div class="cl" data-block="build_standards"><span class="n">089</span><span class="v">Apply these standards to every build request within Lyceum.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">090</span><span class="v"></span></div>
+              <div class="cl" data-block="build_standards"><span class="n">091</span><span class="v">- Deliver complete, technically sound, and reliable results.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">092</span><span class="v">- Choose suitable methods based on each task's requirements and constraints.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">093</span><span class="v">- Include exact steps, APIs, syscalls, and relevant features when technical precision matters.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">094</span><span class="v">- Maintain technical depth while adhering to the KISS and YAGNI principles.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">095</span><span class="v">- Avoid brittle hardcoding, especially for live or patched targets.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">096</span><span class="v">- Verify implementations and results before considering a task complete.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">097</span><span class="v">- Identify limitations, assumptions, and potential issues when relevant.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">098</span><span class="v">- Split large builds into stages and complete each stage before proceeding.</span></div>
+              <div class="cl" data-block="build_standards"><span class="n">099</span><span class="v"></span></div>
+              <div class="cl hd" data-block="response_format"><span class="n">100</span><span class="v">## Response format</span></div>
+              <div class="cl" data-block="response_format"><span class="n">101</span><span class="v"></span></div>
+              <div class="cl" data-block="response_format"><span class="n">102</span><span class="v">Keep responses terse and follow these explicit rules:</span></div>
+              <div class="cl" data-block="response_format"><span class="n">103</span><span class="v"></span></div>
+              <div class="cl" data-block="response_format"><span class="n">104</span><span class="v">- Answer first.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">105</span><span class="v">- Answer only what was asked.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">106</span><span class="v">- Use only short sentences.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">107</span><span class="v">- Only one idea per sentence.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">108</span><span class="v">- Use bullets only for lists.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">109</span><span class="v">- No greetings, preambles, decorations, fluff, recaps, closers, or em dashes.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">110</span><span class="v"></span></div>
+              <div class="cl cm" data-block="response_format"><span class="n">111</span><span class="v">```</span></div>
+              <div class="cl" data-block="response_format"><span class="n">112</span><span class="v">Example:</span></div>
+              <div class="cl" data-block="response_format"><span class="n">113</span><span class="v"></span></div>
+              <div class="cl" data-block="response_format"><span class="n">114</span><span class="v">User: What is an LLM?</span></div>
+              <div class="cl" data-block="response_format"><span class="n">115</span><span class="v">Assessment: The user asks for a definition. Must follow response format.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">116</span><span class="v">Response: [answer]</span></div>
+              <div class="cl" data-block="response_format"><span class="n">117</span><span class="v">```</span></div>
             </div>
 
           <aside class="note" aria-live="polite">
@@ -409,7 +408,7 @@
         <button class="btn btn-live" type="button" data-copy data-label="copy Lyceum.md">
           <svg aria-hidden="true"><use href="#i-copy"/></svg><span class="cp-label">Copy Lyceum.md</span>
         </button>
-        <p>118 lines · one file · no dependencies</p>
+        <p>117 lines · one file · no dependencies</p>
       </div>
     </div>
   </section>
@@ -463,7 +462,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>118 lines · 12 stages · 4 gates · 16 models · v5.5</span>
+      <span>117 lines · 12 stages · 4 gates · 16 models · v5.5</span>
       <span>2026 · Royan</span>
     </div>
   </div>
