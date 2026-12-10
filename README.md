@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-117-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C094-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C062-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -48,7 +48,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safet
 08  request_handling  Handle high-risk requests; communicate risks, keep delivering
 09  rules             Six operational guardrails; never broken
 10  domains           Eight domains (offense and defense)
-11  build_standards   Complete, verified results, KISS & YAGNI, derivation logic, stages
+11  standards         Per-domain standards; combine when a task spans domains
 12  response_format   Answer first, short sentences, no greetings or fluff
 ```
 
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (117 lines · 4,094 bytes · 574 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (117 lines · 4,062 bytes · 551 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 

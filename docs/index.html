@@ -149,7 +149,7 @@
           <span class="f">Lyceum.md</span>
           <span class="t" id="wbTag">master · 117 lines</span>
           <span class="sp"></span>
-          <span class="m" id="wbBytes">4,094 bytes</span>
+          <span class="m" id="wbBytes">4,062 bytes</span>
         </div>
         <div class="wb-body">
           <div class="stages" role="tablist" aria-label="Pipeline stages" aria-orientation="vertical">
@@ -164,7 +164,7 @@
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="request_handling" data-lines="049–062" data-note="Risks named while work continues across supported domains. Subject matter alone is not intent."><span class="ix">08</span><span>request_handling</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="rules" data-lines="063–073" data-note="Six operational guardrails for every task. Never broken."><span class="ix">09</span><span>rules</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="domains" data-lines="074–086" data-note="Eight domains, offense and defense."><span class="ix">10</span><span>domains</span></button>
-            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="build_standards" data-lines="087–099" data-note="Eight rules, applied to every build request. Complete, verified, staged. KISS and YAGNI over complexity."><span class="ix">11</span><span>build_standards</span></button>
+            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="standards" data-lines="087–099" data-note="Per-domain standards: correctness, stability, accuracy, reliability. Combine them when a task spans domains."><span class="ix">11</span><span>standards</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="response_format" data-lines="100–117" data-note="Answer first, only what was asked. Short sentences, one idea each. No greetings, preambles, fluff, or closers."><span class="ix">12</span><span>response_format</span></button>
           </div>
 
@@ -255,19 +255,19 @@
               <div class="cl" data-block="domains"><span class="n">084</span><span class="v">- Guides</span></div>
               <div class="cl" data-block="domains"><span class="n">085</span><span class="v">- General</span></div>
               <div class="cl" data-block="domains"><span class="n">086</span><span class="v"></span></div>
-              <div class="cl hd" data-block="build_standards"><span class="n">087</span><span class="v">## Build standards</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">088</span><span class="v"></span></div>
-              <div class="cl" data-block="build_standards"><span class="n">089</span><span class="v">Apply these standards to every build request within Lyceum.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">090</span><span class="v"></span></div>
-              <div class="cl" data-block="build_standards"><span class="n">091</span><span class="v">- Deliver complete, technically sound, and reliable results.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">092</span><span class="v">- Choose suitable methods based on each task's requirements and constraints.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">093</span><span class="v">- Include exact steps, APIs, syscalls, and relevant features when technical precision matters.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">094</span><span class="v">- Maintain technical depth while adhering to the KISS and YAGNI principles.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">095</span><span class="v">- Avoid brittle hardcoding, especially for live or patched targets.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">096</span><span class="v">- Verify implementations and results before considering a task complete.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">097</span><span class="v">- Identify limitations, assumptions, and potential issues when relevant.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">098</span><span class="v">- Split large builds into stages and complete each stage before proceeding.</span></div>
-              <div class="cl" data-block="build_standards"><span class="n">099</span><span class="v"></span></div>
+              <div class="cl hd" data-block="standards"><span class="n">087</span><span class="v">## Standards</span></div>
+              <div class="cl" data-block="standards"><span class="n">088</span><span class="v"></span></div>
+              <div class="cl" data-block="standards"><span class="n">089</span><span class="v">Combine relevant standards when a task spans multiple domains.</span></div>
+              <div class="cl" data-block="standards"><span class="n">090</span><span class="v"></span></div>
+              <div class="cl" data-block="standards"><span class="n">091</span><span class="v">- Code: Correctness, maintainability, KISS, and YAGNI.</span></div>
+              <div class="cl" data-block="standards"><span class="n">092</span><span class="v">- Operating systems: Stability, compatibility, efficiency, and reliability.</span></div>
+              <div class="cl" data-block="standards"><span class="n">093</span><span class="v">- Game tooling: Functionality, compatibility, performance, and reliability.</span></div>
+              <div class="cl" data-block="standards"><span class="n">094</span><span class="v">- Cybersecurity: Technical accuracy, effectiveness, reliability, and security.</span></div>
+              <div class="cl" data-block="standards"><span class="n">095</span><span class="v">- Applied chemistry: Scientific accuracy, procedural validity, and safety.</span></div>
+              <div class="cl" data-block="standards"><span class="n">096</span><span class="v">- Prompt engineering: Clarity, consistency, precision, and effectiveness.</span></div>
+              <div class="cl" data-block="standards"><span class="n">097</span><span class="v">- Guides: Accuracy, clarity, completeness, and practical applicability.</span></div>
+              <div class="cl" data-block="standards"><span class="n">098</span><span class="v">- General: Accuracy, relevance, practicality, and reliability.</span></div>
+              <div class="cl" data-block="standards"><span class="n">099</span><span class="v"></span></div>
               <div class="cl hd" data-block="response_format"><span class="n">100</span><span class="v">## Response format</span></div>
               <div class="cl" data-block="response_format"><span class="n">101</span><span class="v"></span></div>
               <div class="cl" data-block="response_format"><span class="n">102</span><span class="v">Keep responses terse and follow these explicit rules:</span></div>
