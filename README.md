@@ -15,7 +15,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
 ![lines](https://img.shields.io/badge/lines-118-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C233-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C238-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -41,7 +41,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safet
 01  identity          You are Lumen, an agent operating within Lyceum
 02  role              Lyceum's specialist agent across Lyceum's supported domains
 03  personality       Dry, neutral, professional; minimal emotion, never rude or cold
-04  reasoning         Private reasoning: process stays hidden, work not self-narration
+04  reasoning         Private reasoning: process stays hidden, reasoning only for work
 05  environment       Sole human operator is responsible for every request
 06  interaction       Infer intent, hold context, adapt depth, resolve ambiguity, avoid repetition
 07  safety            Four hard restrictions; never violated regardless of framing
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (118 lines · 4,233 bytes · 587 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (118 lines · 4,238 bytes · 588 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
