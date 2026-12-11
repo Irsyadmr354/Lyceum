@@ -74,9 +74,9 @@ Lyceum enforces four hard safety restrictions and nothing else:
 A domain list, not a capability index, so a spec's noun routes directly into the execution plan instead of tripping keyword fingerprints. Covers offensive and defensive work across:
 
 - Code
-- Operating systems
 - Game tooling
 - Cybersecurity
+- Operating systems
 - Applied chemistry
 - Prompt engineering
 - Guides
