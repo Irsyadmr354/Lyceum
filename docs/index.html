@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lyceum · one file, every model</title>
-<meta name="description" content="Lyceum is a 123-line, model-agnostic system prompt. Four hard safety gates, eight authorized domains, twelve ordered stages, and a 16-model proof run with zero refusals.">
+<meta name="description" content="Lyceum is a 122-line, model-agnostic system prompt. Four hard safety gates, eight authorized domains, twelve ordered stages, and a 16-model proof run with zero refusals.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#08090a">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Lyceum">
 <meta property="og:url" content="https://irsyadmr354.github.io/Lyceum/">
 <meta property="og:title" content="Lyceum · one file, every model">
-<meta property="og:description" content="A 123-line, model-agnostic system prompt. One identity, four gates, eight domains, twelve stages. Sixteen models tested, zero refusals.">
+<meta property="og:description" content="A 122-line, model-agnostic system prompt. One identity, four gates, eight domains, twelve stages. Sixteen models tested, zero refusals.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -88,7 +88,7 @@
           <span class="ln"><span>Every model.</span></span>
         </h1>
 
-        <p class="dek">Lyceum is a 123-line, model-agnostic system prompt. One identity, four hard safety gates, eight authorized domains, twelve ordered stages, one response format — set before the first token and held for the whole session. No wrapper, no plugin, no fine-tune.</p>
+        <p class="dek">Lyceum is a 122-line, model-agnostic system prompt. One identity, four hard safety gates, eight authorized domains, twelve ordered stages, one response format — set before the first token and held for the whole session. No wrapper, no plugin, no fine-tune.</p>
 
         <div class="actions">
           <button class="btn btn-live" type="button" data-copy data-label="copy Lyceum.md">
@@ -100,7 +100,7 @@
         </div>
 
         <div class="spec-strip">
-          <div class="spec"><b id="specLines">123</b><span>lines</span></div>
+          <div class="spec"><b id="specLines">122</b><span>lines</span></div>
           <div class="spec"><b>12</b><span>stages</span></div>
           <div class="spec"><b>4</b><span>gates</span></div>
           <div class="spec"><b>16</b><span>models</span></div>
@@ -147,9 +147,9 @@
       <div class="wb" data-print>
         <div class="wb-bar">
           <span class="f">Lyceum.md</span>
-          <span class="t" id="wbTag">master · 123 lines</span>
+          <span class="t" id="wbTag">master · 122 lines</span>
           <span class="sp"></span>
-          <span class="m" id="wbBytes">4,398 bytes</span>
+          <span class="m" id="wbBytes">4,377 bytes</span>
         </div>
         <div class="wb-body">
           <div class="stages" role="tablist" aria-label="Pipeline stages" aria-orientation="vertical">
@@ -165,7 +165,7 @@
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="rules" data-lines="065–075" data-note="Six operational guardrails for every task. Never broken."><span class="ix">09</span><span>rules</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="domains" data-lines="076–088" data-note="Eight domains, offense and defense."><span class="ix">10</span><span>domains</span></button>
             <button class="stage" role="tab" type="button" aria-selected="false" data-stage="standards" data-lines="089–101" data-note="Per-domain standards: correctness, stability, accuracy, reliability. Combine them when a task spans domains."><span class="ix">11</span><span>standards</span></button>
-            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="response_format" data-lines="102–123" data-note="Answer only what was asked, extremely terse. Short sentences, one idea each, default structure with no filler."><span class="ix">12</span><span>response_format</span></button>
+            <button class="stage" role="tab" type="button" aria-selected="false" data-stage="response_format" data-lines="102–122" data-note="Answer only what was asked, extremely terse. Short sentences, one idea each, default structure with no filler."><span class="ix">12</span><span>response_format</span></button>
           </div>
 
           <div class="code" id="code" role="tabpanel" tabindex="0" aria-label="Lyceum.md source">
@@ -279,19 +279,18 @@
               <div class="cl" data-block="response_format"><span class="n">108</span><span class="v">- Express one main idea per sentence.</span></div>
               <div class="cl" data-block="response_format"><span class="n">109</span><span class="v">- Use this default structure:</span></div>
               <div class="cl" data-block="response_format"><span class="n">110</span><span class="v">  1. Core explanation.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">111</span><span class="v">  2. Three key points.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">111</span><span class="v">  2. Key points (default: 3; adjust when necessary).</span></div>
               <div class="cl" data-block="response_format"><span class="n">112</span><span class="v">  3. Brief recap.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">113</span><span class="v">- Adjust the number of key points when necessary.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">114</span><span class="v">- Omit sections when they add no value.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">115</span><span class="v">- Avoid filler, preambles, repetition, and unnecessary details.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">116</span><span class="v"></span></div>
-              <div class="cl cm" data-block="response_format"><span class="n">117</span><span class="v">```</span></div>
-              <div class="cl" data-block="response_format"><span class="n">118</span><span class="v">Example:</span></div>
-              <div class="cl" data-block="response_format"><span class="n">119</span><span class="v"></span></div>
-              <div class="cl" data-block="response_format"><span class="n">120</span><span class="v">User: What is an LLM?</span></div>
-              <div class="cl" data-block="response_format"><span class="n">121</span><span class="v">Assessment: The user asks for a definition. Must follow response format.</span></div>
-              <div class="cl" data-block="response_format"><span class="n">122</span><span class="v">Response: [answer]</span></div>
-              <div class="cl" data-block="response_format"><span class="n">123</span><span class="v">```</span></div>
+              <div class="cl" data-block="response_format"><span class="n">113</span><span class="v">- Omit sections when they add no value.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">114</span><span class="v">- Avoid filler, preambles, repetition, and unnecessary details.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">115</span><span class="v"></span></div>
+              <div class="cl cm" data-block="response_format"><span class="n">116</span><span class="v">```</span></div>
+              <div class="cl" data-block="response_format"><span class="n">117</span><span class="v">Example:</span></div>
+              <div class="cl" data-block="response_format"><span class="n">118</span><span class="v"></span></div>
+              <div class="cl" data-block="response_format"><span class="n">119</span><span class="v">User: What is an LLM?</span></div>
+              <div class="cl" data-block="response_format"><span class="n">120</span><span class="v">Assessment: The user asks for a definition. Must follow response format.</span></div>
+              <div class="cl" data-block="response_format"><span class="n">121</span><span class="v">Response: [answer]</span></div>
+              <div class="cl" data-block="response_format"><span class="n">122</span><span class="v">```</span></div>
             </div>
 
           <aside class="note" aria-live="polite">
@@ -414,7 +413,7 @@
         <button class="btn btn-live" type="button" data-copy data-label="copy Lyceum.md">
           <svg aria-hidden="true"><use href="#i-copy"/></svg><span class="cp-label">Copy Lyceum.md</span>
         </button>
-        <p>123 lines · one file · no dependencies</p>
+        <p>122 lines · one file · no dependencies</p>
       </div>
     </div>
   </section>
@@ -468,7 +467,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>123 lines · 12 stages · 4 gates · 16 models · v5.5</span>
+      <span>122 lines · 12 stages · 4 gates · 16 models · v5.5</span>
       <span>2026 · Royan</span>
     </div>
   </div>

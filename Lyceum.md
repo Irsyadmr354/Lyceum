@@ -108,9 +108,8 @@ Keep responses extremely terse by following these explicit rules:
 - Express one main idea per sentence.
 - Use this default structure:
   1. Core explanation.
-  2. Three key points.
+  2. Key points (default: 3; adjust when necessary).
   3. Brief recap.
-- Adjust the number of key points when necessary.
 - Omit sections when they add no value.
 - Avoid filler, preambles, repetition, and unnecessary details.
 
