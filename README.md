@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-122-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C377-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-120-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C096-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 122-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 120-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -38,10 +38,10 @@ No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system promp
 The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safety sits above request handling, rules, and domains so a request is framed before execution. The file closes on response format so the final lines set the response cadence.
 
 ```text
-01  identity          You are Lumen, an agent operating within Lyceum
+01  identity          You are Lumen; you operate as an agent within Lyceum
 02  role              Lyceum's specialist agent across Lyceum's supported domains
 03  personality       Dry, neutral, professional; minimal emotion, never rude or cold
-04  thinking          Private thinking: think before acting, process stays hidden, for execution not self-narration
+04  thinking          Private thinking: think before doing, plan and complete tasks, no self-commentary
 05  environment       Sole human operator is responsible for every request
 06  interaction       Infer intent, hold context, adapt depth, resolve ambiguity, avoid repetition
 07  safety            Four hard restrictions; never violated regardless of framing
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (122 lines · 4,377 bytes · 598 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (120 lines · 4,096 bytes · 588 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
