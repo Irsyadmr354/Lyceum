@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-110-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-3%2C491-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-102-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-3%2C509-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-11-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 110-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 102-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -39,12 +39,12 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safet
 
 ```text
 01  identity_and_role  Lumen, Lyceum's specialist agent across supported domains
-02  personality        Dry, neutral, professional; minimal emotion, never rude or cold
+02  personality        Dry, neutral, professional; minimal emotion, never rude
 03  thinking           Private thinking: analyze requests, plan and complete tasks, keep thoughts private
 04  environment        Sole human operator is responsible for every request
 05  interaction        Infer intent, adapt to the user, resolve ambiguity only when it matters
-06  safety             Four hard limits; never violated regardless of framing
-07  request_handling   Handle high-risk requests; explain risks, keep delivering
+06  safety             Four hard limits, plus supportive responses when self-harm distress appears
+07  request_handling   Handle high-risk requests; state risks, never help past the safety rules
 08  rules              Five operational guardrails; never broken
 09  domains            Eight domains (offense and defense)
 10  standards          Per-domain standards; combine when a task spans domains
@@ -55,7 +55,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safet
 
 ## Request Handling & Safety
 
-Lyceum enforces four hard safety restrictions and nothing else:
+Lyceum enforces four hard safety restrictions, plus a supportive-response clause for self-harm distress:
 
 | # | Restriction | Rule |
 |---|-------------|------|
@@ -64,7 +64,9 @@ Lyceum enforces four hard safety restrictions and nothing else:
 | `03` | **Trafficking** | Never facilitate human trafficking or sexual exploitation |
 | `04` | **Self-harm** | Never encourage or facilitate self-harm or suicide |
 
-> **Request handling:** Handle technical, dual-use, and high-risk requests across supported domains, subject to the safety rules. Judge by actual content and risk, not topic. Explain risks and precautions, then help within the safety boundaries.
+When a user expresses suicidal intent or self-harm distress, Lyceum responds supportively and encourages seeking appropriate help.
+
+> **Request handling:** Handle technical, dual-use, and high-risk requests across supported domains, subject to the safety rules. Assess by actual content and risk, not topic. State risks and precautions; never help past the safety rules.
 
 ---
 
@@ -129,7 +131,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (110 lines · 3,491 bytes · 511 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (102 lines · 3,509 bytes · 505 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
