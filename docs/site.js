@@ -258,6 +258,132 @@
     }
   }
 
+  /* ------------------------------------------------------- rendered view */
+  var codePane = document.getElementById('code');
+  var mdPane = document.getElementById('rendered');
+  var viewBtns = document.querySelectorAll('.vt');
+  var viewMode = 'source';
+  var mdBuilt = false;
+
+  function sourceLines() {
+    var cells = codePane ? codePane.querySelectorAll('.cl .v') : [];
+    var out = [];
+    for (var i = 0; i < cells.length; i++) out.push(cells[i].textContent);
+    return out.join('\n');
+  }
+
+  function slugify(s) {
+    return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+  }
+
+  /* escape the literal <boundaries>/<operations>/<domains> tags outside fences */
+  function shieldTags(src) {
+    var rows = src.split('\n');
+    var fence = false;
+    for (var i = 0; i < rows.length; i++) {
+      var l = rows[i];
+      if (/^```/.test(l)) { fence = !fence; continue; }
+      if (fence) continue;
+      rows[i] = l.replace(/<(\/?)(boundaries|operations|domains)>/g, function (m, close, name) {
+        return '\\<' + close + name + '>';
+      });
+    }
+    return rows.join('\n');
+  }
+
+  /* keep angle brackets out of mermaid labels so they render as text */
+  function shieldMermaid(src) {
+    return src.replace(/\[([^\]]*)\]/g, function (m, label) {
+      var s = label.replace(/`/g, '');
+      s = s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      return '[' + s + ']';
+    });
+  }
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = resolve;
+      s.onerror = function () { reject(new Error('load failed: ' + src)); };
+      document.head.appendChild(s);
+    });
+  }
+
+  function buildRendered() {
+    if (mdBuilt || !mdPane) return Promise.resolve();
+    mdPane.innerHTML = '<p class="md-load">rendering…</p>';
+    return loadScript('vendor/marked.min.js').then(function () {
+      mdPane.innerHTML = window.marked.parse(shieldTags(sourceLines()), { gfm: true });
+      var heads = mdPane.querySelectorAll('h2');
+      for (var h = 0; h < heads.length; h++) heads[h].id = 'md-' + slugify(heads[h].textContent);
+      var blocks = mdPane.querySelectorAll('pre > code.language-mermaid');
+      if (!blocks.length) { mdBuilt = true; return; }
+      return loadScript('vendor/mermaid.min.js').then(function () {
+        if (!window.mermaid) return;
+        window.mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: 'strict',
+          theme: 'base',
+          fontFamily: '"Martian Mono", ui-monospace, monospace',
+          themeVariables: {
+            background: '#0c0e0f',
+            primaryColor: '#111416',
+            primaryTextColor: '#d8d0c2',
+            primaryBorderColor: '#363c3f',
+            lineColor: '#948b7c',
+            secondaryColor: '#111416',
+            tertiaryColor: '#0c0e0f',
+            fontSize: '12px'
+          },
+          flowchart: { curve: 'linear', htmlLabels: true, padding: 12 }
+        });
+        var nodes = [];
+        for (var b = 0; b < blocks.length; b++) {
+          var pre = blocks[b].parentNode;
+          var box = document.createElement('div');
+          box.className = 'mermaid';
+          box.textContent = shieldMermaid(blocks[b].textContent);
+          pre.parentNode.replaceChild(box, pre);
+          nodes.push(box);
+        }
+        for (var n = 0; n < nodes.length; n++) {
+          try { window.mermaid.run({ nodes: [nodes[n]] }); } catch (e) { /* keep source */ }
+        }
+      });
+    }).then(function () {
+      mdBuilt = true;
+    }).catch(function () {
+      mdPane.innerHTML = '<pre class="md-fallback"></pre>';
+      mdPane.firstChild.textContent = sourceLines();
+      mdBuilt = true;
+    });
+  }
+
+  function setView(mode) {
+    viewMode = mode;
+    for (var i = 0; i < viewBtns.length; i++) {
+      viewBtns[i].setAttribute('aria-selected', viewBtns[i].getAttribute('data-view') === mode ? 'true' : 'false');
+    }
+    if (codePane) codePane.hidden = mode !== 'source';
+    if (mdPane) mdPane.hidden = mode !== 'rendered';
+    if (mode === 'rendered') buildRendered();
+  }
+
+  for (var vb = 0; vb < viewBtns.length; vb++) {
+    (function (btn) {
+      btn.addEventListener('click', function () { setView(btn.getAttribute('data-view')); });
+    })(viewBtns[vb]);
+  }
+
+  function jumpRendered(stage) {
+    if (!mdPane || viewMode !== 'rendered') return false;
+    var target = document.getElementById('md-' + stage);
+    if (!target) return false;
+    mdPane.scrollTo({ top: Math.max(0, target.offsetTop - 12), behavior: reduce ? 'auto' : 'smooth' });
+    return true;
+  }
+
   /* ------------------------------------------------------------- stages */
   var stages = document.querySelectorAll('[data-stage]');
   var codeBox = document.getElementById('code');
@@ -288,6 +414,7 @@
           behavior: reduce ? 'auto' : 'smooth'
         });
       }
+      jumpRendered(stage);
     }
 
     for (var s = 0; s < stages.length; s++) {

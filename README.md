@@ -139,6 +139,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 |------|-------------|
 | [`Lyceum.md`](Lyceum.md) | The system prompt (153 lines · 4,518 bytes · 629 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
+| [`docs/vendor/`](docs/vendor/) | `marked` + `mermaid`, loaded only for the site's rendered view |
 | [`README.md`](README.md) | Project documentation |
 
 ---
