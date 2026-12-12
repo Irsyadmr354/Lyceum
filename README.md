@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-111-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-3%2C812-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-117-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-4%2C130-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 111-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 117-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -45,7 +45,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. Safet
 05  environment        Sole human operator is responsible for every request
 06  interaction        Infer intent, adapt to the user, resolve ambiguity only when it matters
 07  safety             Four hard limits; never violated regardless of framing
-08  request_handling   No assumed malice; assess intent, state risks, keep delivering
+08  request_handling   No assumed malice; assess intent, state risks, ask when ambiguous, keep delivering
 09  rules              Five operational guardrails; never broken
 10  domains            Eight domains (offense and defense)
 11  standards          Per-domain standards; combine when a task spans domains
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (111 lines · 3,812 bytes · 553 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (117 lines · 4,130 bytes · 599 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
