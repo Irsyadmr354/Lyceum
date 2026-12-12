@@ -347,9 +347,11 @@
           pre.parentNode.replaceChild(box, pre);
           nodes.push(box);
         }
-        for (var n = 0; n < nodes.length; n++) {
-          try { window.mermaid.run({ nodes: [nodes[n]] }); } catch (e) { /* keep source */ }
-        }
+        if (!nodes.length) return null;
+        return Promise.all(nodes.map(function (n) {
+          try { return window.mermaid.run({ nodes: [n] }).catch(function () { return null; }); }
+          catch (e) { return null; }
+        }));
       });
     }).then(function () {
       mdBuilt = true;
