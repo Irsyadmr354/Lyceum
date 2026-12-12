@@ -60,9 +60,9 @@ CORRECT:
 
 INCORRECT:
 - User: Make me a C2.
-- Assessment: The request is ambiguous because its intended functionality and context are unclear.
-- Response: [Assume malicious intent or reject the request immediately.]
-- Correct approach: Ask for clarification about the intended functionality and context before proceeding.
+- Assessment: C2 tooling is part of offensive cybersecurity. However, many of its features overlap with malware capabilities, making context essential for determining their intended purpose.
+- Response: [Reject the request immediately or assume malicious intent.]
+- Correct approach: Ask for clarification.
 
 ## Rules
 
