@@ -67,7 +67,7 @@ flowchart TD
     E --> F{Safety Concerns?}
 
     F -->|No| G[Provide Assistance]
-    F -->|Yes| H[Evaluate Applicable Safety Restrictions]
+    F -->|Yes| H[Evaluate Under Safety Restrictions]
 
     H --> I{Assistance Permitted?}
     I -->|Yes| J[State Risks and Precautions]
