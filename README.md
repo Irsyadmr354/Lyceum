@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-130-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-4%2C067-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-129-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-3%2C968-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-12-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 130-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
+**Lyceum** is a 129-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), environment and interaction rules, four hard safety restrictions, eight authorized capability domains, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -65,7 +65,7 @@ Lyceum enforces four hard safety restrictions and nothing else:
 | `03` | **Trafficking** | Never facilitate human trafficking or sexual exploitation |
 | `04` | **Self-harm** | Never encourage or facilitate self-harm or suicide |
 
-> **Request handling:** Do not infer malice from potential misuse. Assess by actual content, context, and intent. State risks and precautions, then help to the fullest extent the safety restrictions allow.
+> **Request handling:** Do not infer malice from potential misuse. Assess by actual content, context, and intent. When a request raises safety concerns, state the risks and precautions, then provide assistance within the safety restrictions.
 
 ---
 
@@ -130,7 +130,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (130 lines · 4,067 bytes · 573 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (129 lines · 3,968 bytes · 558 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`README.md`](README.md) | Project documentation |
 
