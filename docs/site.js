@@ -348,10 +348,23 @@
           nodes.push(box);
         }
         if (!nodes.length) return null;
-        return Promise.all(nodes.map(function (n) {
-          try { return window.mermaid.run({ nodes: [n] }).catch(function () { return null; }); }
-          catch (e) { return null; }
-        }));
+        return new Promise(function (resolve) {
+          var attempt = 0;
+          function run() {
+            attempt++;
+            var pending = nodes.filter(function (n) { return !n.getAttribute('data-processed'); });
+            if (!pending.length || attempt > 6) { resolve(); return; }
+            Promise.all(pending.map(function (n) {
+              try { return window.mermaid.run({ nodes: [n] }).catch(function () { return null; }); }
+              catch (e) { return null; }
+            })).then(function () {
+              var left = nodes.filter(function (n) { return !n.getAttribute('data-processed'); });
+              if (left.length) setTimeout(run, 250);
+              else resolve();
+            });
+          }
+          setTimeout(run, 30);
+        });
       });
     }).then(function () {
       mdBuilt = true;
