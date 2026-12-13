@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-154-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-6%2C791-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-175-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-7%2C036-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-8-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 154-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), four hard boundaries plus five operational safeguards, eight authorized capability domains, quality standards, and a concise response format.
+**Lyceum** is a 175-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), four hard boundaries plus five operational safeguards, eight authorized capability domains, standards, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -44,8 +44,8 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. The i
 04  boundaries_and_operational_rules       Four hard boundaries plus five operational safeguards
 05  supported_domains                      Eight domains, offense and defense, plus general knowledge
 06  request_handling_and_assessment_workflow  Explicit check, context, scope, safety; examples
-07  quality_standards                      Six standards: complete, accurate, simple, verified
-08  response_format                        Terse prose, Docker example; technical detail preserved
+07  standards                              Three standards: simple and practical, no unfounded claims, verify before done
+08  response_format                        Terse by default: opener, three bullets, conclusion; DNS examples
 ```
 
 ---
@@ -136,7 +136,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (154 lines · 6,791 bytes · 951 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (175 lines · 7,036 bytes · 1,004 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`docs/vendor/`](docs/vendor/) | `marked` + `mermaid`, loaded only for the site's rendered view |
 | [`README.md`](README.md) | Project documentation |
