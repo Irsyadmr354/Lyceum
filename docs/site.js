@@ -273,7 +273,7 @@
   }
 
   function slugify(s) {
-    return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+    return String(s).replace(/^\s*\d+\.\s*/, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
   }
 
   /* escape the literal <boundaries>/<operations>/<domains> tags outside fences */
@@ -395,7 +395,7 @@
     if (!mdPane || viewMode !== 'rendered') return false;
     var target = document.getElementById('md-' + stage);
     if (!target) return false;
-    mdPane.scrollTo({ top: Math.max(0, target.offsetTop - 12), behavior: reduce ? 'auto' : 'smooth' });
+    mdPane.scrollTo({ top: Math.max(0, target.offsetTop - 12), behavior: 'auto' });
     return true;
   }
 
