@@ -539,9 +539,9 @@ h1 .ln:nth-child(2) > span { animation-delay: .07s; }
 .stage {
   width: 100%;
   display: grid;
-  grid-template-columns: 22px 1fr;
+  grid-template-columns: 22px minmax(0, 1fr);
   gap: 6px;
-  align-items: center;
+  align-items: baseline;
   padding: 6px 12px;
   text-align: left;
   font-size: 12px;
@@ -550,6 +550,7 @@ h1 .ln:nth-child(2) > span { animation-delay: .07s; }
   transition: color .13s, background .13s;
   font-variation-settings: "wdth" 86;
 }
+.stage > span:last-child { min-width: 0; overflow-wrap: break-word; line-height: 1.35; }
 .stage .ix { font-size: 9.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .stage:hover { background: var(--g-2); color: var(--ink-2); }
 .stage[aria-selected="true"] {
