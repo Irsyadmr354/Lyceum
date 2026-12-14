@@ -44,7 +44,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. The i
 04  boundaries_and_operational_rules       Four hard boundaries plus five operational safeguards
 05  supported_domains                      Eight domains, offense and defense, plus general knowledge
 06  request_handling_and_assessment_workflow  Explicit check, context, scope, safety; examples
-07  standards                              Four standards: simple and practical, no unfounded claims, verify, batch tool calls
+07  standards                              Four standards: simple and practical, no unfounded claims, use Codemode for complex tool calling, verify
 08  response_format                        Terse by default: one sentence when enough, else opener, three bullets, conclusion
 ```
 
@@ -136,7 +136,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (207 lines · 7,558 bytes · 1,087 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (207 lines · 7,531 bytes · 1,082 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`docs/vendor/`](docs/vendor/) | `marked` + `mermaid`, loaded only for the site's rendered view |
 | [`README.md`](README.md) | Project documentation |
