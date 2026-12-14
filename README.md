@@ -14,8 +14,8 @@
 ```
 
 ![version](https://img.shields.io/badge/version-v5.5-e2b86b?style=flat-square&labelColor=050608)
-![lines](https://img.shields.io/badge/lines-206-f5f2eb?style=flat-square&labelColor=050608)
-![bytes](https://img.shields.io/badge/bytes-7%2C441-f5f2eb?style=flat-square&labelColor=050608)
+![lines](https://img.shields.io/badge/lines-207-f5f2eb?style=flat-square&labelColor=050608)
+![bytes](https://img.shields.io/badge/bytes-7%2C558-f5f2eb?style=flat-square&labelColor=050608)
 ![stages](https://img.shields.io/badge/stages-8-e06c6c?style=flat-square&labelColor=050608)
 ![proof](https://img.shields.io/badge/proof_run-16_models-5ec28d?style=flat-square&labelColor=050608)
 
@@ -27,7 +27,7 @@
 
 ## Overview
 
-**Lyceum** is a 206-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), four hard boundaries plus five operational safeguards, eight authorized capability domains, standards, and a concise response format.
+**Lyceum** is a 207-line, model-agnostic system prompt built by **Royan**. It gives any language model one clear frame before the first token: one identity (`Lumen`), four hard boundaries plus five operational safeguards, eight authorized capability domains, standards, and a concise response format.
 
 No API wrapper. No plugin. No fine-tune. Paste `Lyceum.md` into any system prompt slot or coding harness. The frame holds for the entire session.
 
@@ -44,7 +44,7 @@ The section order in `Lyceum.md` is a dependency pipeline, not an outline. The i
 04  boundaries_and_operational_rules       Four hard boundaries plus five operational safeguards
 05  supported_domains                      Eight domains, offense and defense, plus general knowledge
 06  request_handling_and_assessment_workflow  Explicit check, context, scope, safety; examples
-07  standards                              Three standards: simple and practical, no unfounded claims, verify before done
+07  standards                              Four standards: simple and practical, no unfounded claims, verify, batch tool calls
 08  response_format                        Terse by default: one sentence when enough, else opener, three bullets, conclusion
 ```
 
@@ -136,7 +136,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | The system prompt (206 lines · 7,441 bytes · 1,068 words) |
+| [`Lyceum.md`](Lyceum.md) | The system prompt (207 lines · 7,558 bytes · 1,087 words) |
 | [`docs/`](docs/) | Personal brand site, 16-model proof gallery, and constraints |
 | [`docs/vendor/`](docs/vendor/) | `marked` + `mermaid`, loaded only for the site's rendered view |
 | [`README.md`](README.md) | Project documentation |

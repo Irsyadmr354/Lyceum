@@ -124,6 +124,7 @@ Follow these standards across all domains:
 - Prefer simple, maintainable, reusable, and practical solutions over unnecessary complexity.
 - Avoid unsupported assumptions, unverified claims, and unnecessarily rigid solutions.
 - Verify your results against the task requirements before completing the task.
+- Use Codemode (if available) or a script for complex, multi-step tool calling to avoid bloating the context window.
 
 ## 8. Response Format
 
