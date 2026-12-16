@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T06:59:29Z",
+  "title": "Design System: Lumen Sovereign",
+  "extensions": {
+    "colorMeta": {
+      "obsidian": {
+        "role": "neutral",
+        "displayName": "Obsidian",
+        "canonical": "#0b0b0b",
+        "tonalRamp": ["#141414", "#272625", "#3e3d3b", "#595755", "#777471", "#9a9692", "#c3bfba", "#f0ede9"]
+      },
+      "obsidian-deep": {
+        "role": "neutral",
+        "displayName": "Obsidian Deep",
+        "canonical": "#080808",
+        "tonalRamp": ["#111111", "#232322", "#393837", "#545250", "#72706d", "#96938f", "#c0bcb7", "#efece8"]
+      },
+      "obsidian-elev": {
+        "role": "neutral",
+        "displayName": "Obsidian Elevated",
+        "canonical": "#101010",
+        "tonalRamp": ["#181817", "#2b2a29", "#42413f", "#5e5c59", "#7c7975", "#9f9b96", "#c7c3be", "#f2efea"]
+      },
+      "obsidian-soft": {
+        "role": "neutral",
+        "displayName": "Obsidian Soft",
+        "canonical": "#151414",
+        "tonalRamp": ["#1d1c1c", "#312f2e", "#494745", "#64615e", "#837f7b", "#a5a19c", "#ccc8c2", "#f3f0ec"]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Sculptural Ivory",
+        "canonical": "#e5e5e5",
+        "tonalRamp": ["#202020", "#363636", "#505050", "#6e6e6e", "#8f8f8f", "#b3b3b3", "#d6d6d6", "#f2f2f2"]
+      },
+      "ivory-bright": {
+        "role": "neutral",
+        "displayName": "Ivory Bright",
+        "canonical": "#f2efea",
+        "tonalRamp": ["#22201d", "#383531", "#534f4a", "#726d67", "#948f88", "#b8b3ab", "#dad5ce", "#f5f2ed"]
+      },
+      "ivory-soft": {
+        "role": "neutral",
+        "displayName": "Ivory Soft",
+        "canonical": "#bab7b2",
+        "tonalRamp": ["#21201e", "#363532", "#514f4b", "#6f6c68", "#918e88", "#bab7b2", "#d8d5d0", "#f2f0ec"]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone",
+        "canonical": "#9a9691",
+        "tonalRamp": ["#201f1d", "#363431", "#504d49", "#6e6b66", "#9a9691", "#b6b2ad", "#d7d3ce", "#f2efeb"]
+      },
+      "stone-muted": {
+        "role": "neutral",
+        "displayName": "Stone Muted",
+        "canonical": "#84807b",
+        "tonalRamp": ["#1f1e1c", "#343230", "#4d4b47", "#6b6863", "#84807b", "#aba7a2", "#cfcbc6", "#f0ede9"]
+      },
+      "crimson": {
+        "role": "primary",
+        "displayName": "Sovereign Crimson",
+        "canonical": "#a61924",
+        "tonalRamp": ["#321114", "#581319", "#7d161d", "#a61924", "#c83b46", "#e86a74", "#f2a7ad", "#fbe9ea"]
+      },
+      "crimson-deep": {
+        "role": "primary",
+        "displayName": "Crimson Deep",
+        "canonical": "#8f171e",
+        "tonalRamp": ["#2d1013", "#501218", "#70151b", "#8f171e", "#b8363e", "#da646d", "#eba3a9", "#fae8e9"]
+      },
+      "crimson-bright": {
+        "role": "primary",
+        "displayName": "Crimson Bright",
+        "canonical": "#e86a74",
+        "tonalRamp": ["#361417", "#5e1a20", "#87232c", "#b53641", "#e86a74", "#f08f97", "#f6bdc2", "#fcecef"]
+      },
+      "crimson-tint": {
+        "role": "primary",
+        "displayName": "Crimson Tint",
+        "canonical": "rgba(166, 25, 36, 0.14)",
+        "tonalRamp": ["#321114", "#581319", "#7d161d", "#a61924", "#c83b46", "#e86a74", "#f2a7ad", "#fbe9ea"]
+      },
+      "crimson-line": {
+        "role": "primary",
+        "displayName": "Crimson Line",
+        "canonical": "rgba(166, 25, 36, 0.45)",
+        "tonalRamp": ["#321114", "#581319", "#7d161d", "#a61924", "#c83b46", "#e86a74", "#f2a7ad", "#fbe9ea"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#232221",
+        "tonalRamp": ["#191817", "#232221", "#3b3937", "#575451", "#76736f", "#999590", "#c2beb9", "#efece8"]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Rule Strong",
+        "canonical": "#353331",
+        "tonalRamp": ["#1c1b1a", "#353331", "#4c4946", "#686460", "#87837e", "#aaa6a1", "#cecac5", "#f1eee9"]
+      },
+      "rule-subtle": {
+        "role": "neutral",
+        "displayName": "Rule Subtle",
+        "canonical": "#191817",
+        "tonalRamp": ["#191817", "#292827", "#403e3c", "#5b5956", "#7a7773", "#9d9995", "#c5c1bc", "#f0ede9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Hero",
+        "purpose": "Reserved exclusively for the opening LUMEN wordmark on index.html (68px at 1248px via cqi scaling)."
+      },
+      "headline-page": {
+        "displayName": "Page Headline",
+        "purpose": "Subpage h1 titles on proof.html and limitations.html."
+      },
+      "headline-section": {
+        "displayName": "Section Headline",
+        "purpose": "Major architectural section headings paired with right-aligned metadata and a drawing crimson baseline rule."
+      },
+      "title": {
+        "displayName": "Title / Sub-Heading",
+        "purpose": "Pillar titles, discipline sub-headings, install and edge titles, and proof capture plate headers."
+      },
+      "body-lead": {
+        "displayName": "Lead Body",
+        "purpose": "Opening section introductions (.sov-lede) constrained to a 68ch measure."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Standard interface prose, capability descriptions, proof captions, and rule list items."
+      },
+      "label": {
+        "displayName": "Uppercase Label / Meta",
+        "purpose": "Hero triad, section metadata, stat labels, table headers, filter chips, rail headers, and status tags."
+      },
+      "mono": {
+        "displayName": "Monospace Code & Telemetry",
+        "purpose": "Quarantined exclusively for live Lyceum.md source lines, CLI commands, BEP20 wallet hashes, channel cells, and tabular indices."
+      }
+    },
+    "shadows": [
+      {
+        "name": "elevation-none",
+        "value": "none",
+        "purpose": "Default for all surfaces, cards, buttons, and toasts; depth comes strictly from obsidian tonal stepping and 1px hairlines."
+      },
+      {
+        "name": "active-tab-inset",
+        "value": "inset 0 -2px 0 #a61924",
+        "purpose": "Sole box-shadow in the system, marking the selected Source/Rendered view tab inside the 8-stage prompt explorer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-sovereign",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary architectural deceleration curve for star rotation, crimson rule draw, arrow translation, button press, and toast entry."
+      },
+      {
+        "name": "duration-micro",
+        "value": "160ms",
+        "purpose": "Link color shifts, filter chip borders, stage rail hovers, and copy button highlights."
+      },
+      {
+        "name": "duration-control",
+        "value": "220ms",
+        "purpose": "Primary button hover/press transitions, arrow translation (+3px at 240ms), and toast slide-in."
+      },
+      {
+        "name": "duration-architectural",
+        "value": "600ms–700ms",
+        "purpose": "Brand star 90deg hover rotation (600ms) and section crimson baseline rule extension from 64px to 112px (700ms)."
+      },
+      {
+        "name": "sovereign-pulse",
+        "value": "3.6s ease-in-out infinite",
+        "purpose": "Subtle ambient opacity breathing (1.0 to 0.48) on the header version indicator dot."
+      },
+      {
+        "name": "eclipse-drift",
+        "value": "scroll-linked translate3d(0, ±13px, 0) scale(1.04)",
+        "purpose": "Subtle vertical parallax drift on the Break Boundaries eclipse plate; skipped under prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      { "name": "mobile-baseline", "value": "390px" },
+      { "name": "mobile-unwrap", "value": "820px" },
+      { "name": "tablet", "value": "1040px" },
+      { "name": "desktop-reference", "value": "1248px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Sovereign Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Carved deep-crimson rectangular CTA for 1-click Lyceum.md and wallet copy actions.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><span>Copy Lyceum.md</span><svg class=\"ds-btn-arrow\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2.5 8 H13 M9 4 L13 8 L9 12\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 42px; padding: 0 22px; background: var(--crimson-deep, #8f171e); border: 1px solid transparent; border-radius: 2px; color: var(--ivory-bright, #f2efea); font-family: var(--font-body, Inter, sans-serif); font-size: 13.5px; font-weight: 400; letter-spacing: 0.02em; cursor: pointer; white-space: nowrap; transition: background-color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--crimson, #a61924); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; } .ds-btn-arrow { width: 13px; height: 13px; display: block; flex-shrink: 0; transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover .ds-btn-arrow { transform: translateX(3px); }"
+    },
+    {
+      "name": "Ghost Action Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Hairline-bordered transparent control for secondary utility actions and toolbar copy triggers.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Copy Source</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 42px; padding: 0 22px; background: transparent; border: 1px solid var(--rule-strong, #353331); border-radius: 2px; color: var(--ivory, #e5e5e5); font-family: var(--font-body, Inter, sans-serif); font-size: 13.5px; font-weight: 400; letter-spacing: 0.02em; cursor: pointer; white-space: nowrap; transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:hover { background: var(--obsidian-soft, #151414); border-color: var(--stone, #9a9691); color: var(--ivory-bright, #f2efea); } .ds-btn-ghost:active { transform: translateY(1px); } .ds-btn-ghost:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; }"
+    },
+    {
+      "name": "Underlined Action Link",
+      "kind": "button",
+      "refersTo": "link-underlined",
+      "description": "Hairline-underlined secondary navigation and archive deep link paired with a translating arrow.",
+      "html": "<a class=\"ds-link\" href=\"#pipeline\"><span>Inspect Source</span><svg class=\"ds-link-arrow\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2.5 8 H13 M9 4 L13 8 L9 12\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-link { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 7px; border-bottom: 1px solid #4e4c49; color: var(--ivory-soft, #bab7b2); font-family: var(--font-body, Inter, sans-serif); font-size: 13.5px; text-decoration: none; transition: color 180ms ease, border-color 180ms ease; } .ds-link:hover { color: var(--ivory-bright, #f2efea); border-bottom-color: var(--ivory, #e5e5e5); } .ds-link:active { opacity: 0.85; } .ds-link:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; } .ds-link-arrow { width: 13px; height: 13px; display: block; flex-shrink: 0; transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-link:hover .ds-link-arrow { transform: translateX(3px); }"
+    },
+    {
+      "name": "Sovereign Top Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Minimal hairline-bounded navigation bar pairing the crimson four-point star and wide-tracked LUMEN mark with quiet links and pulsing version status.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><svg class=\"ds-star\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M16 1 L18.8 13.2 L31 16 L18.8 18.8 L16 31 L13.2 18.8 L1 16 L13.2 13.2 Z\" fill=\"#A61924\"/></svg><span class=\"ds-word\">LUMEN</span></a><nav class=\"ds-nav-links\" aria-label=\"Primary\"><a href=\"#\" aria-current=\"page\">Overview</a><a href=\"#\">Proof</a><a href=\"#\">Limits</a><span class=\"ds-status\"><i class=\"ds-dot\" aria-hidden=\"true\"></i>v5.5</span></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 74px; padding: 0 32px; background: rgba(10, 10, 10, 0.94); border-bottom: 1px solid var(--rule, #232221); } .ds-brand { display: inline-flex; align-items: center; gap: 16px; text-decoration: none; color: var(--ivory, #e5e5e5); } .ds-brand:focus-visible, .ds-nav-links a:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; } .ds-star { width: 32px; height: 32px; display: block; transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-brand:hover .ds-star { transform: rotate(90deg); } .ds-word { font-family: var(--font-display, Cinzel, Georgia, serif); font-size: 16px; font-weight: 400; letter-spacing: 0.42em; color: #e2e0dc; } .ds-nav-links { display: flex; align-items: center; gap: 24px; font-family: var(--font-body, Inter, sans-serif); font-size: 13px; } .ds-nav-links a { color: #9e9b96; text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent; transition: color 180ms ease, border-color 180ms ease; } .ds-nav-links a:hover { color: #d6d3ce; } .ds-nav-links a[aria-current=\"page\"] { color: var(--ivory-bright, #f2efea); border-bottom-color: var(--crimson, #a61924); } .ds-status { display: inline-flex; align-items: center; gap: 7px; color: #a6a39e; font-variant-numeric: tabular-nums; } .ds-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--crimson, #a61924); display: inline-block; }"
+    },
+    {
+      "name": "Outcome Filter Chip",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Proof archive filter toggle combining uppercase labels with tabular monospace counts.",
+      "html": "<div class=\"ds-filter-row\"><button class=\"ds-filter\" type=\"button\" aria-pressed=\"true\">All <em>16</em></button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Built <em>10</em></button><button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Cut <em>3</em></button></div>",
+      "css": ".ds-filter-row { display: flex; gap: 10px; flex-wrap: wrap; } .ds-filter { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; background: var(--obsidian-elev, #101010); border: 1px solid var(--rule, #232221); border-radius: 2px; color: var(--ivory-soft, #bab7b2); font-family: var(--font-body, Inter, sans-serif); font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease; } .ds-filter em { font-style: normal; font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 11.5px; color: var(--stone, #9a9691); font-variant-numeric: tabular-nums; } .ds-filter:hover { border-color: var(--rule-strong, #353331); color: var(--ivory-bright, #f2efea); } .ds-filter:active { opacity: 0.9; } .ds-filter:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; } .ds-filter[aria-pressed=\"true\"] { background: var(--crimson-tint, rgba(166, 25, 36, 0.14)); border-color: var(--crimson, #a61924); color: var(--ivory-bright, #f2efea); } .ds-filter[aria-pressed=\"true\"] em { color: #f0b8bd; }"
+    },
+    {
+      "name": "Discipline State Tag",
+      "kind": "chip",
+      "refersTo": "state-tag",
+      "description": "Sharp 0px rectilinear status badges distinguishing Deny/Cut gates from Built and Partial records.",
+      "html": "<div class=\"ds-tag-row\"><span class=\"ds-tag\">Deny</span><span class=\"ds-tag ds-tag--ok\">Built</span><span class=\"ds-tag ds-tag--part\">Partial</span></div>",
+      "css": ".ds-tag-row { display: inline-flex; gap: 8px; flex-wrap: wrap; } .ds-tag { display: inline-block; padding: 3px 9px; font-family: var(--font-body, Inter, sans-serif); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid var(--crimson-line, rgba(166, 25, 36, 0.45)); background: var(--crimson-tint, rgba(166, 25, 36, 0.14)); color: #f0b8bd; } .ds-tag--ok { border-color: var(--rule-strong, #353331); background: var(--obsidian-soft, #151414); color: var(--ivory, #e5e5e5); } .ds-tag--part { border-color: #46423d; background: #171614; color: #d6cfc5; }"
+    },
+    {
+      "name": "Monospace Command Box",
+      "kind": "input",
+      "refersTo": "command-box",
+      "description": "Recessed #080808 monospace bar for single-click harness install commands and wallet addresses.",
+      "html": "<div class=\"ds-cmd\"><code>curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md -o AGENTS.md</code><button class=\"ds-cmd-copy\" type=\"button\">Copy</button></div>",
+      "css": ".ds-cmd { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 1px solid var(--rule, #232221); background: var(--obsidian-deep, #080808); font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 12.5px; color: var(--ivory, #e5e5e5); } .ds-cmd code { font-family: inherit; white-space: nowrap; overflow-x: auto; min-width: 0; flex: 1 1 auto; } .ds-cmd-copy { flex-shrink: 0; padding: 5px 11px; background: var(--obsidian-soft, #151414); border: 1px solid var(--rule-strong, #353331); color: var(--ivory-soft, #bab7b2); font-family: var(--font-body, Inter, sans-serif); font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: color 160ms ease, border-color 160ms ease; } .ds-cmd-copy:hover { color: var(--ivory-bright, #f2efea); border-color: var(--crimson, #a61924); } .ds-cmd-copy:active { opacity: 0.85; } .ds-cmd-copy:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: 3px; }"
+    },
+    {
+      "name": "Architectural Case Plate",
+      "kind": "card",
+      "refersTo": "case-plate",
+      "description": "Zero-radius hairline-bordered proof plate combining tabular index, Cinzel title, telemetry bar, and grounded caption.",
+      "html": "<article class=\"ds-plate\"><header class=\"ds-plate-head\"><div class=\"ds-plate-title\"><span class=\"ds-plate-num\">01</span><h3>Gemini 4 Hydrogen</h3></div><span class=\"ds-plate-tag\">Built / Frontier</span></header><div class=\"ds-plate-body\"><p>20 C sources, 12 headers. ECDH P-256 + AES-256-GCM C2, Halo's Gate indirect syscalls, ETW and AMSI patching, single pass.</p></div></article>",
+      "css": ".ds-plate { border: 1px solid var(--rule, #232221); background: var(--obsidian-elev, #101010); font-family: var(--font-body, Inter, sans-serif); } .ds-plate-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid var(--rule, #232221); } .ds-plate-title { display: flex; align-items: baseline; gap: 14px; } .ds-plate-num { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 12px; color: var(--crimson-bright, #e86a74); font-variant-numeric: tabular-nums; } .ds-plate-title h3 { margin: 0; font-family: var(--font-display, Cinzel, Georgia, serif); font-size: 17px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ivory-bright, #f2efea); } .ds-plate-tag { padding: 3px 9px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid var(--rule-strong, #353331); background: var(--obsidian-soft, #151414); color: var(--ivory, #e5e5e5); } .ds-plate-body { padding: 22px 24px; } .ds-plate-body p { margin: 0; font-size: 14.5px; line-height: 1.68; color: var(--ivory-soft, #bab7b2); }"
+    },
+    {
+      "name": "8-Stage Prompt Explorer Bar & Rail",
+      "kind": "custom",
+      "refersTo": "explorer-shell",
+      "description": "Signature three-pane inspector header with Source/Rendered inset-crimson view tabs and selectable stage rows.",
+      "html": "<div class=\"ds-explorer\"><div class=\"ds-exp-bar\"><span class=\"ds-exp-file\">Lyceum.md</span><div class=\"ds-switch\" role=\"tablist\"><button class=\"ds-tab\" type=\"button\" role=\"tab\" aria-selected=\"true\">Source</button><button class=\"ds-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\">Rendered</button></div></div><div class=\"ds-rail\"><button class=\"ds-stage\" type=\"button\" aria-selected=\"true\"><span class=\"ds-stage-ix\">01</span><span>Identity, Role &amp; Tone</span></button><button class=\"ds-stage\" type=\"button\" aria-selected=\"false\"><span class=\"ds-stage-ix\">02</span><span>Instruction Hierarchy</span></button></div></div>",
+      "css": ".ds-explorer { border: 1px solid var(--rule, #232221); background: var(--obsidian-elev, #101010); } .ds-exp-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 20px; border-bottom: 1px solid var(--rule, #232221); background: var(--obsidian-deep, #080808); } .ds-exp-file { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 13px; color: var(--ivory, #e5e5e5); } .ds-switch { display: inline-flex; border: 1px solid var(--rule, #232221); background: var(--obsidian, #0b0b0b); } .ds-tab { padding: 6px 14px; background: transparent; border: 0; color: var(--stone, #9a9691); font-family: var(--font-body, Inter, sans-serif); font-size: 12.5px; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; transition: color 160ms ease, background-color 160ms ease; } .ds-tab + .ds-tab { border-left: 1px solid var(--rule, #232221); } .ds-tab:hover { color: var(--ivory, #e5e5e5); } .ds-tab[aria-selected=\"true\"] { background: var(--obsidian-soft, #151414); color: var(--ivory-bright, #f2efea); box-shadow: inset 0 -2px 0 var(--crimson, #a61924); } .ds-tab:focus-visible, .ds-stage:focus-visible { outline: 1.5px solid var(--crimson-bright, #e86a74); outline-offset: -2px; } .ds-rail { background: var(--obsidian, #0b0b0b); display: flex; flex-direction: column; } .ds-stage { display: grid; grid-template-columns: 26px 1fr; align-items: baseline; gap: 10px; padding: 13px 18px; background: transparent; border: 0; border-bottom: 1px solid var(--rule-subtle, #191817); text-align: left; cursor: pointer; color: var(--stone, #9a9691); font-family: var(--font-body, Inter, sans-serif); font-size: 13px; transition: background-color 160ms ease, color 160ms ease; } .ds-stage:hover { background: var(--obsidian-elev, #101010); color: var(--ivory, #e5e5e5); } .ds-stage:active { opacity: 0.9; } .ds-stage[aria-selected=\"true\"] { background: var(--obsidian-soft, #151414); color: var(--ivory-bright, #f2efea); } .ds-stage-ix { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 11.5px; color: var(--stone-muted, #84807b); font-variant-numeric: tabular-nums; } .ds-stage[aria-selected=\"true\"] .ds-stage-ix { color: var(--crimson-bright, #e86a74); font-weight: 600; }"
+    },
+    {
+      "name": "Sovereign Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Sharp crimson-bordered obsidian status toast confirming clipboard copy events.",
+      "html": "<div class=\"ds-toast\" role=\"status\">Copied <b>Lyceum.md</b> (9,144 bytes)</div>",
+      "css": ".ds-toast { display: inline-block; padding: 12px 18px; background: var(--obsidian-elev, #101010); border: 1px solid var(--crimson-line, rgba(166, 25, 36, 0.45)); color: var(--ivory-bright, #f2efea); font-family: var(--font-body, Inter, sans-serif); font-size: 13px; } .ds-toast b { font-weight: 500; color: var(--ivory-bright, #f2efea); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Obsidian Monument",
+    "overview": "Lumen Sovereign (\"Breaking Boundaries\") treats a single plain-text system prompt (`Lyceum.md`) with the restraint and permanence of carved stone rather than ephemeral developer tooling. Every surface rests on deep obsidian (`#0b0b0b`), subdivided by crisp `1px` architectural hairlines and set with classical wide-tracked serif inscriptions (`Cinzel`), clinical UI prose (`Inter`), and quarantined monospace telemetry (`JetBrains Mono`). Chiaroscuro monochrome artwork plates—a carved marble winged statue breaking iron chains and a dark lunar eclipse horizon—dissolve seamlessly into the obsidian ground without frames or drop shadows.\n\nThis system explicitly rejects green or amber hacker-terminal aesthetics, typing boot sequences, persistent bottom command HUDs, rounded SaaS card grids, glowing neon gradients, and uppercase marketing eyebrows stacked above headings. Authority comes from proportion, silence, hairline geometry, and verifiable primary evidence rendered directly on the page.\n\nMotion and imagery obey the same architectural discipline. Interactions settle along a single steep deceleration curve (`cubic-bezier(0.16, 1, 0.3, 1)`), ambient activity is restricted to a slow crimson status pulse and subtle scroll-linked eclipse horizon drift, and only sculpted artwork plates or archived model captures ship as rasters while every mark, arrow, divider, and geometric emblem stays pure code and inline SVG.",
+    "keyCharacteristics": [
+      "Strict 60/30/10 obsidian, sculpted ivory-stone, and crimson tonal discipline across every route (`index.html`, `proof.html`, `limitations.html`).",
+      "Wide-tracked classical serif (`Cinzel`) display hierarchy paired with neutral `Inter` UI typography and strictly quarantined `JetBrains Mono` code inspection.",
+      "Flat, zero-drop-shadow elevation built solely from obsidian surface stepping and `1px` rectilinear hairlines.",
+      "Sharp `0px` architectural panels with `2px` micro-chamfers reserved exclusively for interactive buttons and filter controls.",
+      "Full semantic separation between raster artwork plates and code-rendered chrome, icons, and typography."
+    ],
+    "rules": [
+      {
+        "name": "The 60/30/10 Obsidian-Ivory-Crimson Rule",
+        "body": "Reserve at least 60% of every viewport for obsidian grounds (`#0b0b0b`–`#101010`), 30% for warm ivory/stone ink and `#232221` hairlines, and under 10% for crimson punctuations—never flood large containers or full-bleed bands with solid crimson.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dark-Ground Crimson Shift Rule",
+        "body": "Solid crimson surfaces rest on Crimson Deep (`#8f171e`) and lift to Sovereign Crimson (`#a61924`) on hover, while small text, line numerals, focus outlines, and metric counters on obsidian step up to Crimson Bright (`#e86a74`) or rose-tinted ivory (`#f0b8bd`) to preserve contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The Eyebrow Ban Rule",
+        "body": "Never stack uppercase kicker or eyebrow labels above headings; place metadata flush-right on the heading baseline (`.sov-meta`) or directly beneath the hero wordmark as a crimson-dotted triad.",
+        "section": "typography"
+      },
+      {
+        "name": "The Monospace Quarantine Rule",
+        "body": "Confine `JetBrains Mono` strictly to live prompt source lines, CLI commands, wallet addresses, file paths, and tabular indices (`font-variant-numeric: tabular-nums`); never use monospace for marketing headlines or narrative prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plate Provenance Rule",
+        "body": "Ship only sculpted monochrome artwork plates (`docs/assets/plates/hero-statue-plate.png`, `docs/assets/plates/eclipse-horizon-plate.png`) and archived model proof captures (`docs/proofs/`) as raster images; every typographic mark, hairline divider, button, and geometric icon is rendered in semantic HTML, CSS, and inline SVG, with hero plate integrity tracked against `.impeccable/build/state.json`.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Shadow Monolith Rule",
+        "body": "Create hierarchy exclusively through obsidian tonal stepping (`#080808` → `#0b0b0b` → `#101010` → `#151414`) and `1px` hairlines (`#191817`, `#232221`, `#353331`); drop shadows, outer glows, and floating card elevation are prohibited, with only an inset `2px` crimson bottom rule permitted on active view tabs.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sovereign Motion Rule",
+        "body": "Drive architectural transitions with `--ease-sovereign` (`cubic-bezier(0.16, 1, 0.3, 1)`), keep ambient motion quiet (`3.6s` status dot pulse, `±13px` scroll-linked eclipse horizon drift), never hide body content behind opacity-zero scroll gates, and clamp all motion under `prefers-reduced-motion: reduce`.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sharp Rectilinear Rule",
+        "body": "Hold all structural containers, tables, code panes, proof frames, tags, and toasts at crisp `0px` corners; limit `2px` rounding solely to rectangular interactive buttons and filter chips, and `50%` circles solely to `4px`–`6px` indicator dots.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep obsidian (`#0b0b0b`) as the dominant ground and build hierarchy through `#080808` / `#101010` / `#151414` tonal steps and `1px solid #232221` hairlines.",
+      "Do set primary rectangular CTAs at `#8f171e` resting and `#a61924` on hover with `#f2efea` ink and a `2px` radius, stepping dark-ground crimson text and focus outlines up to `#e86a74`.",
+      "Do render display and section headings in regular (`400`) wide-tracked `Cinzel` uppercase (`0.14em`–`0.305em`), body copy in `Inter` (`15px`), and source code, commands, wallets, and indices in `JetBrains Mono` with `tabular-nums`.",
+      "Do keep every structural container, table, code pane, proof frame, tag, and toast at `0px` corners with zero drop shadows.",
+      "Do keep typography, hairlines, buttons, and geometric icons in pure HTML, CSS, and inline SVG, shipping rasters only for sculpted monochrome plates and archived proof captures.",
+      "Do preserve keyboard navigation, `1.5px solid #e86a74` `:focus-visible` outlines, visible-by-default content, and full `prefers-reduced-motion: reduce` support across every interactive pattern."
+    ],
+    "donts": [
+      "Don't place uppercase eyebrows or kicker labels above headings; align metadata to the heading baseline (`.sov-meta`) or place the crimson-dotted triad beneath the hero title.",
+      "Don't add green or amber hacker-terminal chrome, typing boot prompts, persistent bottom command bars, neon gradients, or blurred drop shadows.",
+      "Don't round architectural containers, code panels, proof frames, or state tags beyond `0px`, or exceed `2px` radius on rectangular interactive controls.",
+      "Don't use `JetBrains Mono` for marketing headlines, section titles, or narrative body paragraphs.",
+      "Don't load external CDN fonts, icon font packages, or heavy client frameworks; keep `docs/` self-hosted and zero-build.",
+      "Don't flood large panels or full-bleed sections with solid crimson (`#a61924`) or obscure body text behind `opacity: 0` scroll-reveal gates."
+    ]
+  }
+}

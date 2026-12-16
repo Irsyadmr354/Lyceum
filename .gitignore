@@ -1,0 +1,10 @@
+# Impeccable runtime and local-only artifacts (keep config.json, design.json, surfaces/)
+.impeccable/build/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
+
+# Local plate mirror and reference assets not shipped to GitHub Pages
+/assets/
+docs/SOVEREIGN.png
+docs/fonts/schibsted-grotesk-*.woff2
