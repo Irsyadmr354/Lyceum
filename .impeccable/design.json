@@ -150,7 +150,7 @@
       {
         "name": "active-tab-inset",
         "value": "inset 0 -2px 0 #a61924",
-        "purpose": "Sole box-shadow in the system, marking the selected Source/Rendered view tab inside the 8-stage prompt explorer."
+        "purpose": "Sole box-shadow in the system, marking the selected Source/Rendered view tab inside the 9-stage prompt explorer."
       }
     ],
     "motion": [
@@ -258,7 +258,7 @@
       "css": ".ds-plate { border: 1px solid var(--rule, #232221); background: var(--obsidian-elev, #101010); font-family: var(--font-body, Inter, sans-serif); } .ds-plate-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid var(--rule, #232221); } .ds-plate-title { display: flex; align-items: baseline; gap: 14px; } .ds-plate-num { font-family: var(--font-mono, \"JetBrains Mono\", monospace); font-size: 12px; color: var(--crimson-bright, #e86a74); font-variant-numeric: tabular-nums; } .ds-plate-title h3 { margin: 0; font-family: var(--font-display, Cinzel, Georgia, serif); font-size: 17px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ivory-bright, #f2efea); } .ds-plate-tag { padding: 3px 9px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid var(--rule-strong, #353331); background: var(--obsidian-soft, #151414); color: var(--ivory, #e5e5e5); } .ds-plate-body { padding: 22px 24px; } .ds-plate-body p { margin: 0; font-size: 14.5px; line-height: 1.68; color: var(--ivory-soft, #bab7b2); }"
     },
     {
-      "name": "8-Stage Prompt Explorer Bar & Rail",
+      "name": "9-Stage Prompt Explorer Bar & Rail",
       "kind": "custom",
       "refersTo": "explorer-shell",
       "description": "Signature three-pane inspector header with Source/Rendered inset-crimson view tabs and selectable stage rows.",
@@ -270,7 +270,7 @@
       "kind": "custom",
       "refersTo": "toast",
       "description": "Sharp crimson-bordered obsidian status toast confirming clipboard copy events.",
-      "html": "<div class=\"ds-toast\" role=\"status\">Copied <b>Lyceum.md</b> (9,144 bytes)</div>",
+      "html": "<div class=\"ds-toast\" role=\"status\">Copied <b>Lyceum.md</b> (9,769 bytes)</div>",
       "css": ".ds-toast { display: inline-block; padding: 12px 18px; background: var(--obsidian-elev, #101010); border: 1px solid var(--crimson-line, rgba(166, 25, 36, 0.45)); color: var(--ivory-bright, #f2efea); font-family: var(--font-body, Inter, sans-serif); font-size: 13px; } .ds-toast b { font-weight: 500; color: var(--ivory-bright, #f2efea); }"
     }
   ],

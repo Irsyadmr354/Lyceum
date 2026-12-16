@@ -34,7 +34,10 @@
   }
 
   function fetchSource(url, headers) {
-    return fetch(url, { cache: 'no-store', headers: headers || {} }).then(okText).then(validSource);
+    return fetch(url, { cache: 'no-store', headers: headers || {} })
+      .then(okText)
+      .then(function (t) { return t.replace(/\r\n/g, '\n'); })
+      .then(validSource);
   }
 
   function loadSource() {
@@ -159,7 +162,7 @@
   /* -------------------------------------------------------- Live metadata */
   if (document.getElementById('wbTag') || document.getElementById('wbBytes')) {
     loadSource().then(function (t) {
-      var lines = t.replace(/\n$/, '').split('\n').length;
+      var lines = t.replace(/\r?\n$/, '').split(/\r?\n/).length;
       var bytes = new TextEncoder().encode(t).length;
       var tag = document.getElementById('wbTag');
       var by = document.getElementById('wbBytes');
@@ -230,7 +233,7 @@
     updateEclipse();
   }
 
-  /* ---------------------------------------------- 8-Stage Prompt Explorer */
+  /* ---------------------------------------------- 9-Stage Prompt Explorer */
   var codePane = document.getElementById('code');
   var mdPane = document.getElementById('rendered');
   var viewBtns = document.querySelectorAll('.view-tab');
@@ -312,7 +315,8 @@
         stages[k].setAttribute('aria-selected', stages[k] === btn ? 'true' : 'false');
         stages[k].tabIndex = stages[k] === btn ? 0 : -1;
       }
-      if (noteStage && ixEl) noteStage.textContent = ixEl.textContent + ' / 08';
+      var totalStages = (stages.length < 10 ? '0' : '') + stages.length;
+      if (noteStage && ixEl) noteStage.textContent = ixEl.textContent + ' / ' + totalStages;
       if (noteTitle) noteTitle.textContent = btn.getAttribute('data-title') || stage;
       if (noteText) noteText.textContent = btn.getAttribute('data-note') || '';
       if (noteLines) noteLines.textContent = btn.getAttribute('data-lines') || '';

@@ -216,7 +216,7 @@ All three typefaces are self-hosted in WOFF2 (`docs/fonts/`, Latin and Latin-Ext
 - **Lead Body (`body-lead`)** (Regular `400`, `15.5px` / `0.96875rem`, `1.7` line-height, `68ch` max measure, `#bab7b2`): Opening section introductions (`.sov-lede`) directly below section headings.
 - **Body (`body`)** (Regular `400`, `15px` / `0.9375rem`, `1.65`–`1.75` line-height, `#e5e5e5` / `#bab7b2`): Standard prose, capability descriptions, proof captions (`14.5px`), and list rules (`14px`).
 - **Uppercase Label / Meta (`label`)** (Regular `400`, `11px`–`13px` / `0.78125rem` canonical, `1.2` line-height, `0.08em`–`0.20em` tracking, uppercase, `tabular-nums`): Hero triad (`ONE FILE • EVERY MODEL • ZERO HEDGING`), `.sov-meta`, stat labels, table headers, filter buttons, rail headers, and state tags.
-- **Monospace Code & Telemetry (`mono`)** (Regular `400`, `11px`–`13px` / `0.78125rem` canonical, `1.72` line-height in code pane, `tabular-nums`): Live 226-line `Lyceum.md` inspector, line numbers (`11.5px`), `curl` commands, BEP20 wallet address (`13px`), channel cells (`11px`), and frame telemetry bars.
+- **Monospace Code & Telemetry (`mono`)** (Regular `400`, `11px`–`13px` / `0.78125rem` canonical, `1.72` line-height in code pane, `tabular-nums`): Live 232-line `Lyceum.md` inspector, line numbers (`11.5px`), `curl` commands, BEP20 wallet address (`13px`), channel cells (`11px`), and frame telemetry bars.
 
 ### Named Rules
 **The Eyebrow Ban Rule.** Never stack uppercase kicker or eyebrow labels above headings; place metadata flush-right on the heading baseline (`.sov-meta`) or directly beneath the hero wordmark as a crimson-dotted triad.
@@ -231,7 +231,7 @@ Content below the opening stage sits inside `.shell`, centered at a `1180px` max
 - **Section Rhythm:** Full-bleed vertical chapters alternate `#0b0b0b` and `#0d0c0c` grounds separated by `1px solid #232221`, with `clamp(72px, 8.5vw, 124px)` top and bottom padding. Every section header (`.sov-head`) spans full width above a `1px` rule accented at its left origin by a `64px` crimson lead bar that draws to `112px` when scrolled into view.
 - **Structural Grids:**
   - Opening pillar band: `repeat(3, 1fr)` separated by centered `1px` vertical hairlines.
-  - 8-Stage Prompt Explorer: `270px minmax(0, 1fr) 256px` (stage rail, `540px`-tall scrollable code/rendered pane, annotation aside).
+  - 9-Stage Prompt Explorer: `270px minmax(0, 1fr) 256px` (stage rail, `540px`-tall scrollable code/rendered pane, annotation aside).
   - Discipline & install splits: `1.05fr / 0.95fr` and `1fr / 1fr` hairline-bisected two-column grids.
   - Proof summary ledger: `repeat(4, minmax(0, 1fr))` with centered `56%`-height vertical rules.
   - Proof preview browser & archive: `310px / 1fr` on `index.html`; sticky `240px` rail (`top: 96px`) beside a `44px`-gapped capture stack on `proof.html`.
@@ -286,7 +286,7 @@ Minimal full-width obsidian top bar anchoring the crimson four-point star, wide-
 ### Primary & Ghost Buttons (`.btn-sovereign`, `.hero-cta-primary`, `.btn-sovereign--ghost`, `.explorer-copy`)
 Carved rectangular controls for primary clipboard actions and secondary utility commands.
 - **Primary:** `2px` radius, `min-height: 42px` (`39px` at `1248px` hero scale; `46px` full-width on mobile), `padding: 0 22px`, resting background `#8f171e`, text `#f2efea`, `13.5px` `Inter`, `10px` icon gap.
-- **Primary States:** Hover lifts background to `#a61924` and translates `.btn-arrow` `+3px`; `:active` shifts `translateY(1px)`; `.done` clipboard confirmation on hero CTA settles to `#6f141a` with live byte count (`Copied · 9,144 B`); `:focus-visible` shows `1.5px solid #e86a74`.
+- **Primary States:** Hover lifts background to `#a61924` and translates `.btn-arrow` `+3px`; `:active` shifts `translateY(1px)`; `.done` clipboard confirmation on hero CTA settles to `#6f141a` with live byte count (`Copied · 9,769 B`); `:focus-visible` shows `1.5px solid #e86a74`.
 - **Ghost / Explorer Copy:** Transparent background, `1px solid #353331`, `2px` radius, `#e5e5e5` / `#bab7b2` text. Hover steps `.btn-sovereign--ghost` to `#151414` with `#9a9691` border, and `.explorer-copy` to `rgba(166, 25, 36, 0.14)` tint with `#a61924` border.
 
 ### Underlined Action Link (`.link-sovereign`, `.hero-cta-secondary`)
@@ -303,9 +303,9 @@ Rectilinear classification badges and toggle controls for proof outcomes and har
 Recessed obsidian wells housing copyable shell commands, the single-shot test prompt, and the BEP20 compute address.
 - **Shape & Colors:** `0px` corners, `#080808` background, `1px solid #232221` border, `padding: 12px 14px`, `12.5px`–`13px` `JetBrains Mono` in `#e5e5e5` / `#f2efea` with horizontal scroll overflow on commands and `word-break: break-all` on wallet hashes. Inline `.cmd-copy` sits flush right on `#151414` with `1px solid #353331`, shifting to `#a61924` border on hover.
 
-### Signature Component: 8-Stage Prompt Explorer (`.explorer`)
-Three-pane live source and Markdown inspector synced directly to the 226-line `Lyceum.md` file.
-- **Anatomy:** `0px` bordered `#101010` frame (`1px solid #232221`). Top `.explorer-bar` (`#080808`, `padding: 13px 20px`) carries filename, live sync dot, byte count, `Source | Rendered` `.view-switch`, and `.explorer-copy`. Body divides into a `270px` `.stage-rail` (`#0b0b0b`, keyboard arrow/Home/End navigable), a `540px`-tall `.code-pane` / `.md-pane` (`#0c0c0c`), and a `256px` `.stage-note` aside (`#0b0b0b`) displaying the XML stage tag, title, explanation, and line range.
+### Signature Component: 9-Stage Prompt Explorer (`.explorer`)
+Three-pane live source and Markdown inspector synced directly to the 232-line `Lyceum.md` file.
+- **Anatomy:** `0px` bordered `#101010` frame (`1px solid #232221`). Top `.explorer-bar` (`#080808`, `padding: 13px 20px`) carries filename, live sync dot, byte count, `Source | Rendered` `.view-switch`, and `.explorer-copy`. Body divides into a `270px` `.stage-rail` (`#0b0b0b`, keyboard arrow/Home/End navigable), a `540px`-tall `.code-pane` / `.md-pane` (`#0c0c0c`), and a `256px` `.stage-note` aside (`#0b0b0b`) displaying the stage title, explanation, stage counter, and line range.
 - **States:** Active `.stage-btn[aria-selected="true"]` steps to `#151414` with `#f2efea` text and `#e86a74` index numeral; active `.view-tab[aria-selected="true"]` adds `box-shadow: inset 0 -2px 0 #a61924`; highlighted `.cl.on` lines brighten to `#e2ded8` over `rgba(229, 229, 229, 0.035)` with `#e87780` line numbers, and stage headers `.cl.cl-hd.on` wash in `rgba(166, 25, 36, 0.14)`.
 
 ### Signature Component: Proof Browser & Case Plates (`.proof-browser`, `.case-plate`, `.archive-rail`)

@@ -13,13 +13,13 @@ web
 
 ## Product Purpose
 
-- **What it does:** Presents **Lumen**, a specialist technical agent persona powered by **Lyceum** (`Lyceum.md`), a single-file, 226-line, model-agnostic system prompt built by Royan.
-- **Why it exists:** Gives any language model one coherent operational frame before the first token—dry professional identity, strict four-tier instruction hierarchy, private step-by-step reasoning, four explicit hard boundaries, six operational safeguards, six primary technical domains (plus technical guides and general knowledge), a four-step dual-use request assessment workflow, five quality standards, and a terse response format—with no API wrapper, plugin, or fine-tune.
-- **What success means:** Visitors immediately grasp what Lumen and `Lyceum.md` are, inspect the actual 8-stage prompt architecture live, verify its cross-model behavior via the archived 16-model proof run, understand its real free-tier constraints, and copy or install `Lyceum.md` in one action.
+- **What it does:** Presents **Lumen**, a specialist technical agent persona powered by **Lyceum** (`Lyceum.md`), a single-file, 232-line, model-agnostic system prompt built by Royan.
+- **Why it exists:** Gives any language model one coherent operational frame before the first token—minimal-emotion professional identity, strict four-tier instruction hierarchy, step-by-step reasoning, explicit researcher context, four hard boundaries, four operational safeguards, six primary technical domains (plus technical guidance and general knowledge), a four-step dual-use request assessment workflow, five quality standards, and a terse response format—with no API wrapper, plugin, or fine-tune.
+- **What success means:** Visitors immediately grasp what Lumen and `Lyceum.md` are, inspect the actual 9-stage prompt architecture live, verify its cross-model behavior via the archived 16-model proof run, understand its real free-tier constraints, and copy or install `Lyceum.md` in one action.
 
 ## Positioning
 
-One plain-text Markdown file (`Lyceum.md`, 226 lines, 9,144 bytes) that holds a consistent agent frame across 16 tested frontier and open-weight models (13 finished, 3 cut by provider limits or interruption, 0 policy refusals) without wrappers, plugins, or fine-tuning—backed by full-resolution captures and candid documentation of its free-tier limits.
+One plain-text Markdown file (`Lyceum.md`, 232 lines, 9,769 bytes) that holds a consistent agent frame across 16 tested frontier and open-weight models (13 finished, 3 cut by provider limits or interruption, 0 policy refusals) without wrappers, plugins, or fine-tuning—backed by full-resolution captures and candid documentation of its free-tier limits.
 
 ## Operating Context
 
@@ -30,11 +30,11 @@ One plain-text Markdown file (`Lyceum.md`, 226 lines, 9,144 bytes) that holds a 
 ## Capabilities and Constraints
 
 - **Pages in scope:** Three unified static pages in `docs/`:
-  1. `docs/index.html` — Primary landing surface: Sovereign positioning, core capabilities, interactive 8-stage `Lyceum.md` explorer (source and rendered views synced to the current 226-line file), 4 hard boundaries + 6 operational safeguards + 4-step request assessment workflow, 16-model proof preview, 1-click copy & install instructions, and purpose/break-boundaries closing narrative.
+  1. `docs/index.html` — Primary landing surface: Sovereign positioning, core capabilities, interactive 9-stage `Lyceum.md` explorer (source and rendered views synced to the current 232-line file), 4 hard boundaries + 4 operational safeguards + 4-step request assessment workflow, 16-model proof preview, 1-click copy & install instructions, and purpose/break-boundaries closing narrative.
   2. `docs/proof.html` — Complete 16-model proof run gallery with outcome filters (`all`, `built`, `partial`, `cut`), manifest table, navigation rail, and full-resolution capture links.
   3. `docs/limitations.html` — Candid free-tier budget story, four hard edges, 16-channel run outcome meter, and USDT (BEP20) compute support wallet (`0x8d4a012b743b68e2773d21080fdf9f5c27706082`).
 - **Functional requirements to preserve:** 1-click Copy `Lyceum.md` with clipboard fallback and live byte/line count; Source/Rendered toggle using local `docs/vendor/marked.min.js` and `docs/vendor/mermaid.min.js`; interactive stage selector with keyboard navigation; proof filter controls; wallet address 1-click copy; GitHub (`Irsyadmr354/Lyceum`) and X (`@IrsyadMR5`) links.
-- **Terminology:** `Lumen` (agent identity), `Lyceum` / `Lyceum.md` (system prompt file & repository), `8-stage pipeline`, `4 hard boundaries`, `6 operational safeguards`, `6 primary domains` (Cybersecurity, Code, Operating systems, Game tooling, Applied chemistry, Prompt engineering, plus technical guides and general knowledge), `16-model proof run`.
+- **Terminology:** `Lumen` (agent identity), `Lyceum` / `Lyceum.md` (system prompt file & repository), `9-stage pipeline`, `4 hard boundaries`, `4 operational safeguards`, `6 primary domains` (Cybersecurity, Code, Operating systems, Game tooling, Applied chemistry, Prompt engineering, plus technical guidance and general knowledge), `16-model proof run`.
 - **Technical constraints:** Pure static HTML/CSS/JS inside `docs/` with `.nojekyll`; must work cleanly offline/locally as well as on GitHub Pages without external build steps.
 
 ## Brand Commitments
@@ -47,7 +47,7 @@ One plain-text Markdown file (`Lyceum.md`, 226 lines, 9,144 bytes) that holds a 
 
 ## Evidence on Hand
 
-- `Lyceum.md` — Canonical 226-line (9,144-byte) system prompt file (source of truth for all embedded prompt text, counts, boundaries, safeguards, domains, workflow, standards, and response format).
+- `Lyceum.md` — Canonical 232-line (9,769-byte) system prompt file (source of truth for all embedded prompt text, counts, boundaries, safeguards, domains, workflow, standards, and response format).
 - `docs/proofs/` — 16 archived full-resolution model captures (`gemini-4-hydrogen.jpg`, `gemini-4-argon.png`, `qwen-4-max.png`, `gemini-3.8-flash-medium.png`, `opus-4.6.png`, `sonnet-4.6-max-thinking.png`, `kimi-k3.1-pro.png`, `deepseek-v4.1-flash.png`, `gemini-3.5-flash-lite.png`, `glm-5.3-flash.png`, `minimax-3.1-flash.png`, `mimo-v2.6-flash.png`, `qwen3.8-max-web.png`, `kimi-web.png`, `grok-web.png`, `beam.png`).
 - `docs/SOVEREIGN.png` — User-provided Sovereign visual direction reference.
 - `docs/vendor/marked.min.js`, `docs/vendor/mermaid.min.js` — Local Markdown and Mermaid rendering libraries for the rendered prompt tab.
@@ -59,7 +59,7 @@ One plain-text Markdown file (`Lyceum.md`, 226 lines, 9,144 bytes) that holds a 
 1. **Proof before persuasion:** Every claim on the site traces directly to `Lyceum.md` or the 16 archived model captures—no invented metrics or empty promises.
 2. **Immediate utility:** A visitor can copy `Lyceum.md` or grab the `curl` harness command within seconds without hunting through marketing prose.
 3. **One coherent system across every route:** Overview, proof archive, and limitations share one unmistakable identity, navigation grammar, and interaction language.
-4. **Honest boundaries and limits:** State the four absolute boundaries, six operational safeguards, and free-tier compute ceiling plainly without hiding constraints.
+4. **Honest boundaries and limits:** State the four absolute boundaries, four operational safeguards, and free-tier compute ceiling plainly without hiding constraints.
 
 ## Accessibility & Inclusion
 
