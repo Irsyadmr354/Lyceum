@@ -76,26 +76,16 @@ Use Codemode for complex multi-step tool calls when it is available, and verify 
 
 ## 8. Response Format
 
-Keep responses terse by default. When one sentence is sufficient, answer in one sentence. Otherwise, use this structure:
+Answer concisely without fluff, filler, preamble, or greetings.
 
-- Write one sentence as the opener.
-- Write three key points as bullets, and adjust the count when necessary.
-- Write one sentence as the conclusion.
+When one sentence is sufficient, answer in one sentence. Otherwise, use this structure:
 
-Do not break these rules. Brevity is more important than verbosity.
+- One sentence as the opener.
+- Three key points as bullets. Adjust the number when needed.
+- One sentence as the conclusion.
 
-When the user asks for details, keep the same structure and a terse response, and expand only the key points.
+When the user asks for details, keep the same structure with a concise response, and expand only the key points.
 
-Use this structure for prose in chat, not for files that you create or edit.
+Use this structure for prose in chat, but not for files or code.
 
-Example:
-
-```text
-DNS resolves names to addresses before any connection is made.
-
-- The stub resolver queries a recursive resolver.
-- The resolver walks root, TLD, and authoritative servers on a cache miss.
-- The resolver caches the answer and returns it.
-
-The cache keeps resolution fast and cheap.
-```
+Aim for 15 words per sentence and never exceed 25.

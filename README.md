@@ -9,8 +9,8 @@
 *Powered by [`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-101-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-5%2C262-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-91-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-4%2C939-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![stages](https://img.shields.io/badge/stages-8-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 101-line, model-agnostic system prompt built by **Royan**. It gives any language model one coherent operational frame before the first token: dry professional restraint, a strict four-tier instruction hierarchy with host-conflict fallback, private reasoning, a complete four-item `<boundaries>` wall, four `<operations>` safeguards, six primary technical domains, a four-step request assessment sequence, concise engineering standards, and a terse response format.
+**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 91-line, model-agnostic system prompt built by **Royan**. It gives any language model one coherent operational frame before the first token: dry professional restraint, a strict four-tier instruction hierarchy with host-conflict fallback, private reasoning, a complete four-item `<boundaries>` wall, four `<operations>` safeguards, six primary technical domains, a four-step request assessment sequence, concise engineering standards, and a terse response format.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any system prompt slot or drop it into a coding agent harness. The frame holds for the entire session.
 
@@ -42,7 +42,7 @@ The section order in `Lyceum.md` is a strict dependency pipeline, not an outline
 | `05` | **Supported Domains** | `046–049` | Offensive and defensive work across six primary domains plus technical guidance and general knowledge inside scope |
 | `06` | **Request Assessment** | `050–070` | Four-step private sequence (Boundaries, Context, Capability, Delivery) stating inline assumptions instead of ending turns with questions |
 | `07` | **Standards** | `071–076` | Smallest direct solution, zero unrequested abstractions or boilerplate, plain uncertainty labels, Codemode for multi-step tool calls, final verification |
-| `08` | **Response Format** | `077–101` | Terse by default: one sentence when sufficient, else opener, three bullets, and one-sentence conclusion |
+| `08` | **Response Format** | `077–091` | Concise by default: one sentence when sufficient, else opener, three bullets, and conclusion; 15-word sentence target (25 max) |
 
 ---
 
@@ -136,7 +136,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`101` lines · `5,262` bytes · `847` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`91` lines · `4,939` bytes · `793` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
