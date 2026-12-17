@@ -176,20 +176,34 @@
   /* -------------------------------------------------------- GitHub stars */
   var starEls = document.querySelectorAll('[data-stars]');
   if (starEls.length && /^https?:/.test(location.protocol)) {
-    fetch('https://api.github.com/repos/' + REPO, {
-      headers: { Accept: 'application/vnd.github+json' },
-      cache: 'no-store'
-    }).then(function (r) {
-      if (!r.ok) throw new Error(String(r.status));
-      return r.json();
-    }).then(function (d) {
-      if (typeof d.stargazers_count !== 'number') return;
-      var formatted = d.stargazers_count.toLocaleString('en-US');
+    var STAR_KEY = 'lyceum_gh_stars';
+    var STAR_TTL = 5 * 60 * 1000;
+    function renderStars(count) {
+      var formatted = count.toLocaleString('en-US');
       for (var s = 0; s < starEls.length; s++) {
         starEls[s].textContent = formatted;
+        starEls[s].setAttribute('aria-label', formatted + ' GitHub stars');
         starEls[s].hidden = false;
       }
-    }).catch(function () {});
+    }
+    var cached = null;
+    try { cached = JSON.parse(sessionStorage.getItem(STAR_KEY) || 'null'); } catch (e) {}
+    if (cached && typeof cached.count === 'number') {
+      renderStars(cached.count);
+    }
+    if (!cached || (Date.now() - (cached.ts || 0)) > STAR_TTL) {
+      fetch('https://api.github.com/repos/' + REPO, {
+        headers: { Accept: 'application/vnd.github+json' },
+        cache: 'no-store'
+      }).then(function (r) {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      }).then(function (d) {
+        if (typeof d.stargazers_count !== 'number') return;
+        renderStars(d.stargazers_count);
+        try { sessionStorage.setItem(STAR_KEY, JSON.stringify({ count: d.stargazers_count, ts: Date.now() })); } catch (e) {}
+      }).catch(function () {});
+    }
   }
 
   /* ------------------------------------------------------ Scroll reveals */
