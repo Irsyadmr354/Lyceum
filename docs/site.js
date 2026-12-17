@@ -182,8 +182,12 @@
       var formatted = count.toLocaleString('en-US');
       for (var s = 0; s < starEls.length; s++) {
         starEls[s].textContent = formatted;
-        starEls[s].setAttribute('aria-label', formatted + ' GitHub stars');
         starEls[s].hidden = false;
+        var wrap = starEls[s].closest ? starEls[s].closest('[data-stars-wrap]') : null;
+        if (wrap) {
+          wrap.setAttribute('aria-label', formatted + ' GitHub stars');
+          wrap.hidden = false;
+        }
       }
     }
     var cached = null;

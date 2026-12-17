@@ -16,7 +16,7 @@
 <meta property="og:title" content="Lumen — Limits & Compute">
 <meta property="og:description" content="The prompt has no budget. Sixteen models on free tiers, three runs cut by time, and one address for compute.">
 <meta property="og:image" content="https://irsyadmr354.github.io/Lyceum/og.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=5.5.2">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -35,8 +35,14 @@
       <a href="limitations.html" aria-current="page">Limits</a>
       <a class="nav-stars" href="https://github.com/Irsyadmr354/Lyceum" target="_blank" rel="noopener">
         <span>GitHub</span>
-        <span class="nav-stars-count" data-stars hidden></span>
+        <span class="nav-stars-pill" data-stars-wrap hidden>
+          <svg class="nav-star-ico" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1.25l2.06 4.18 4.61.67-3.34 3.25.79 4.59L8 11.77l-4.12 2.17.79-4.59L1.33 6.1l4.61-.67L8 1.25z" fill="currentColor"/>
+          </svg>
+          <span class="nav-stars-count" data-stars></span>
+        </span>
       </a>
+      <span class="nav-divider" aria-hidden="true"></span>
       <span class="nav-status" aria-label="Release version 5.5"><i class="status-dot" aria-hidden="true"></i><span>v5.5</span></span>
     </nav>
   </div>
@@ -198,6 +204,6 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="site.js" defer></script>
+<script src="site.js?v=5.5.2" defer></script>
 </body>
 </html>

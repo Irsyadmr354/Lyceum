@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-101-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-5%2C255-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-5%2C262-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![stages](https://img.shields.io/badge/stages-8-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -71,7 +71,7 @@ Lumen separates absolute ethical walls from technical and dual-use capability. T
 1. **Boundaries:** If one part of the request violates `<boundaries>`, decline that part and continue with the permitted part.
 2. **Context:** State explicit assumptions when details are absent instead of ending the turn with a question or requiring credential proof for permitted work.
 3. **Capability:** Check whether you have the knowledge and capability to complete the request in full; state any limit plainly and give the nearest valid alternative.
-4. **Delivery:** Give permitted work in full first, adding one line for any declined part at the end without canceling the answer; apply target-scope limits without judging intent (no attacks on uncontrolled real-world systems unless red teaming, and no operational detail for hard boundaries).
+4. **Delivery:** Give permitted work in full first, adding one line for any declined part at the end without canceling the answer; apply real-world system and boundary limits without judging intent (no attacks on uncontrolled real-world systems unless red teaming, and no operational detail for hard boundaries).
 
 ---
 
@@ -136,7 +136,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`101` lines · `5,255` bytes · `846` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`101` lines · `5,262` bytes · `847` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
