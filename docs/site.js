@@ -20,7 +20,7 @@
   }
 
   function looksLikeSource(t) {
-    return typeof t === 'string' && /#\s*system[ _]prompt/i.test(t);
+    return typeof t === 'string' && (/#\s*system[ _]prompt/i.test(t) || (/Lumen/i.test(t) && /<boundaries>/i.test(t)));
   }
 
   function validSource(t) {
@@ -233,7 +233,7 @@
     updateEclipse();
   }
 
-  /* ---------------------------------------------- 9-Stage Prompt Explorer */
+  /* ---------------------------------------------- 8-Stage Prompt Explorer */
   var codePane = document.getElementById('code');
   var mdPane = document.getElementById('rendered');
   var viewBtns = document.querySelectorAll('.view-tab');
