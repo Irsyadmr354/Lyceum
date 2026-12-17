@@ -140,8 +140,6 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 | [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`232` lines · `9,769` bytes · `1,394` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
-| [`PRODUCT.md`](PRODUCT.md) | Product truth, scope, capabilities, and evidence inventory |
-| [`DESIGN.md`](DESIGN.md) | Lumen Sovereign visual design system (`#0B0B0B` / `#E5E5E5` / `#A61924`, `Cinzel` / `Inter` / `JetBrains Mono`) |
 | [`README.md`](README.md) | Project documentation |
 
 ---
