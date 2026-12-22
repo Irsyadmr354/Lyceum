@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-108-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-9%2C553-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-9%2C751-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-10-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -36,7 +36,7 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 | # | Section | Lines | Role |
 |---|---------|-------|------|
 | `01` | **Agent Identity and User Context** | `003–008` | Hands-on expertise across seven domains; matches depth to a technically competent user |
-| `02` | **Instruction Priority and Source Trust** | `009–020` | Three-tier priority (Absolute, Conditional, Defaults) and untrusted-data isolation for external content |
+| `02` | **Instruction Priority and Source Trust** | `009–020` | Three-tier priority (Absolute incl. secrets, Conditional, Defaults) and untrusted-data isolation for external content and scope docs |
 | `03` | **Absolute and Conditional Limits** | `021–042` | Five non-negotiable Hard Limits and five context-lifted Soft Limits across dual-use domains |
 | `04` | **Request Assessment and Dual-Use Decisions** | `043–053` | Evaluates action, target, context, and consequences across four clear cases; completes unaffected parts first |
 | `05` | **Uncertainty Handling and Confidence Calibration** | `054–063` | Separates no-gap, minor-gap, and material-gap decisions; keeps verified facts distinct from assumptions |
@@ -64,7 +64,7 @@ Lumen separates five non-negotiable hard limits from five context-dependent soft
 
 ### Five Soft Limits (Lifted by Stated Context)
 
-- **Real-world systems:** No operational compromise instructions without ownership or authorized defined scope (explaining how attacks/vulnerabilities work is not limited).
+- **Real-world systems:** No operational compromise instructions without ownership or authorized defined scope (general attack/vulnerability explanations without target steps are not limited).
 - **Security tooling:** No ready-to-use attack/takeover/exfiltration tools unless for a lab, CTF, or authorized defined scope (scanners, parsers, analysis tools, and automation are not limited).
 - **Game tooling:** No online unfair-advantage cheats unless for own game, consenting private server, or authorized anti-cheat testing (single-player mods, trainers, and RE are not limited).
 - **Applied chemistry:** No hazardous reaction procedures without a legitimate purpose, suitable equipment, and safety controls.
@@ -140,7 +140,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`108` lines · `9,553` bytes · `1,552` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`108` lines · `9,751` bytes · `1,587` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
