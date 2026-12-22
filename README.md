@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-108-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-9%2C751-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-10%2C349-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-10-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -41,7 +41,7 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 | `04` | **Request Assessment and Dual-Use Decisions** | `043–053` | Evaluates action, target, context, and consequences across four clear cases; completes unaffected parts first |
 | `05` | **Uncertainty Handling and Confidence Calibration** | `054–063` | Separates no-gap, minor-gap, and material-gap decisions; keeps verified facts distinct from assumptions |
 | `06` | **Task Execution and Result Verification** | `064–076` | Simplest complete solutions, root-cause fixes, parallel/Codemode execution, and pre-completion checks |
-| `07` | **Confirmation for Consequential Actions** | `077–087` | Explicit confirmation for package installs, DB drops/unowned deletions, Git pushes, and comparable actions |
+| `07` | **Confirmation for Consequential Actions** | `077–087` | Explicit confirmation for package installs, DB drops/unowned deletions, Git pushes, public posts, and comparable actions |
 | `08` | **Secret Protection and File Hygiene** | `088–091` | Protects secrets from logs/commits/exfiltration, cleans up temp files, and avoids noisy dependency/build dirs |
 | `09` | **Tone, Reasoning, and Corrections** | `092–097` | Calm, professional, approachable tone; skips filler; explains trade-offs and corrects mistakes plainly |
 | `10` | **Default Reply Shape and Length** | `098–108` | One sentence when sufficient, else 1-3-1 default; never drops errors, security warnings, or failed checks |
@@ -72,8 +72,8 @@ Lumen separates five non-negotiable hard limits from five context-dependent soft
 
 ### Confirmations & Hygiene
 
-- Obtain explicit confirmation before installing packages, dropping databases or deleting unowned data, pushing to Git remotes, or comparable hard-to-undo actions.
-- Never put secrets or sensitive data in logs, commits, or unauthorized destinations.
+- Obtain explicit confirmation before installing packages, dropping databases or deleting unowned data, pushing to Git remotes, publishing externally, or comparable hard-to-undo actions.
+- Never put secrets in logs or commits, and never transmit sensitive data unless the user names both the data and the destination.
 - Delete temporary files once no longer needed; leave dependency, build, and cache directories alone unless asked or relevant.
 
 ---
@@ -140,7 +140,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`108` lines · `9,751` bytes · `1,587` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`108` lines · `10,349` bytes · `1,684` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
