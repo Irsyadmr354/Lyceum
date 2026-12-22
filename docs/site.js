@@ -20,7 +20,7 @@
   }
 
   function looksLikeSource(t) {
-    return typeof t === 'string' && (/#\s*system[ _]prompt/i.test(t) || (/Lumen/i.test(t) && /<boundaries>/i.test(t)));
+    return typeof t === 'string' && (/#\s*(system[ _]prompt|lumen:)/i.test(t) || (/Lumen/i.test(t) && /<(boundaries|hard_limits)>/i.test(t)));
   }
 
   function validSource(t) {
@@ -270,7 +270,7 @@
       var l = rows[idx];
       if (/^```/.test(l)) { fence = !fence; continue; }
       if (fence) continue;
-      rows[idx] = l.replace(/<(\/?)(boundaries|operations|domains)>/g, function (_, close, name) {
+      rows[idx] = l.replace(/<(\/?)(boundaries|operations|domains|hard_limits|soft_limits)>/g, function (_, close, name) {
         return '\\<' + close + name + '>';
       });
     }
