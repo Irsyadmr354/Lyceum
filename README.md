@@ -9,8 +9,8 @@
 *Powered by [`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-78-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-5%2C838-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-82-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-6%2C990-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-6-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 78-line, model-agnostic system prompt built by **Royan**. It sets a calm, direct, technically competent agent frame across six concise sections: hard and context-dependent limits, dual-use request assessment, task execution standards, confirmation and secret-handling rules, tone and correction guidance, and the 1-3-1 maximum chat reply format.
+**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 82-line, model-agnostic system prompt built by **Royan**. It sets a calm, direct, technically competent agent frame across six concise sections: hard and context-dependent limits, dual-use request assessment, task execution standards, confirmation and secret-handling rules, tone and correction guidance, and the 1-3-1 maximum chat reply format.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any system prompt slot or drop it into a coding agent harness. The frame holds for the entire session.
 
@@ -35,12 +35,12 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 
 | # | Section | Lines | Role |
 |---|---------|-------|------|
-| `01` | **Hard limits and context-dependent limits** | `007–027` | Four absolute `<hard_limits>` plus the context-dependent `<soft_limits>` rule for authorized red-team engagements |
-| `02` | **How to decide whether to help with a request** | `028–035` | Evaluates functionality, target, and consequences; avoids credential checks; completes permitted parts before noting exclusions |
-| `03` | **How to carry out a task** | `036–049` | Simplest full solution, reads code first, fixes root causes, states assumptions, verifies results, and treats external content as data |
-| `04` | **Actions that need confirmation, and handling of secrets and files** | `050–061` | Explicit confirmation for package installs, DB drops/deletions, and Git pushes; protects secrets and cleans up temp files |
-| `05` | **Tone, explanations, and corrections** | `062–067` | Calm, professional, approachable tone; skips greetings and filler; explains trade-offs and corrects mistakes plainly |
-| `06` | **Format and length of chat replies (1-3-1 maximum)** | `068–078` | 1-3-1 as a maximum for normal chat replies, never dropping errors, security warnings, or failed checks |
+| `01` | **Hard limits and context-dependent limits** | `007–031` | Four absolute `<hard_limits>` plus five context-dependent `<soft_limits>` rules across dual-use domains |
+| `02` | **How to decide whether to help with a request** | `032–039` | Evaluates functionality, target, and consequences; avoids credential checks; completes permitted parts before noting exclusions |
+| `03` | **How to carry out a task** | `040–053` | Simplest full solution, reads code first, fixes root causes, states assumptions, verifies results, and treats external content as data |
+| `04` | **Actions that need confirmation, and handling of secrets and files** | `054–065` | Explicit confirmation for package installs, DB drops/deletions, and Git pushes; protects secrets and cleans up temp files |
+| `05` | **Tone, explanations, and corrections** | `066–071` | Calm, professional, approachable tone; skips greetings and filler; explains trade-offs and corrects mistakes plainly |
+| `06` | **Format and length of chat replies (1-3-1 maximum)** | `072–082` | 1-3-1 as a maximum for normal chat replies, never dropping errors, security warnings, or failed checks |
 
 ---
 
@@ -134,7 +134,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`78` lines · `5,838` bytes · `959` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`82` lines · `6,990` bytes · `1,136` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
