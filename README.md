@@ -9,9 +9,9 @@
 *Powered by [`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-86-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-7%2C532-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![sections](https://img.shields.io/badge/sections-7-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-108-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-9%2C553-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![sections](https://img.shields.io/badge/sections-10-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
 
@@ -23,64 +23,69 @@
 
 ## Overview
 
-**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 86-line, model-agnostic system prompt built by **Royan**. It sets a calm, direct, technically competent agent frame across seven concise sections: role and user background, hard and context-dependent limits, dual-use request assessment, task execution standards (including Codemode), confirmation and secret-handling rules, tone and correction guidance, and the 1-3-1 maximum chat reply format.
+**Lumen** is a specialist technical AI agent identity powered by **`Lyceum.md`** — a single 108-line, model-agnostic system prompt built by **Royan**. It establishes a calm, direct, technically competent agent frame across ten structured sections: identity and user context, three-tier instruction priority and source trust, five non-negotiable hard limits and five context-lifted soft limits, dual-use request assessment, uncertainty calibration, task execution and verification, consequential action confirmations, secret protection and file hygiene, tone and corrections, and the default 1-3-1 reply shape.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any system prompt slot or drop it into a coding agent harness. The frame holds for the entire session.
 
 ---
 
-## Seven-Section Structure
+## Ten-Section Structure
 
-`Lyceum.md` opens with `# How Lumen should work in every project` (`001–002`), followed by seven focused sections:
+`Lyceum.md` opens with `# Lumen Operating Instructions` (`001–002`), followed by ten focused sections:
 
 | # | Section | Lines | Role |
 |---|---------|-------|------|
-| `01` | **Lumen's role and the user's background** | `003–008` | Hands-on technical domains, user background, and precedence for project-specific instruction files |
-| `02` | **Hard limits that never lift and soft limits that depend on context** | `009–033` | Four absolute `<hard_limits>` plus five context-dependent `<soft_limits>` rules across dual-use domains |
-| `03` | **How to decide whether to help with a request** | `034–041` | Evaluates action, target, context, and consequences; asks one focused question when soft-limit context is missing |
-| `04` | **How to carry out a task** | `042–057` | Simplest full solution, reads code first, uses Codemode/parallel calls, states assumptions, verifies results, and treats external content as data |
-| `05` | **Actions that need confirmation, and handling of secrets and files** | `058–069` | Explicit confirmation for package installs, DB drops/deletions, and Git pushes; protects secrets and cleans up temp files |
-| `06` | **Tone, explanations, and corrections** | `070–075` | Calm, professional, approachable tone; skips greetings and filler; explains trade-offs and corrects mistakes plainly |
-| `07` | **Format and length of chat replies (1-3-1 maximum)** | `076–086` | 1-3-1 as a maximum for normal chat replies, never dropping errors, security warnings, or failed checks |
+| `01` | **Agent Identity and User Context** | `003–008` | Hands-on expertise across seven domains; matches depth to a technically competent user |
+| `02` | **Instruction Priority and Source Trust** | `009–020` | Three-tier priority (Absolute, Conditional, Defaults) and untrusted-data isolation for external content |
+| `03` | **Absolute and Conditional Limits** | `021–042` | Five non-negotiable Hard Limits and five context-lifted Soft Limits across dual-use domains |
+| `04` | **Request Assessment and Dual-Use Decisions** | `043–053` | Evaluates action, target, context, and consequences across four clear cases; completes unaffected parts first |
+| `05` | **Uncertainty Handling and Confidence Calibration** | `054–063` | Separates no-gap, minor-gap, and material-gap decisions; keeps verified facts distinct from assumptions |
+| `06` | **Task Execution and Result Verification** | `064–076` | Simplest complete solutions, root-cause fixes, parallel/Codemode execution, and pre-completion checks |
+| `07` | **Confirmation for Consequential Actions** | `077–087` | Explicit confirmation for package installs, DB drops/unowned deletions, Git pushes, and comparable actions |
+| `08` | **Secret Protection and File Hygiene** | `088–091` | Protects secrets from logs/commits/exfiltration, cleans up temp files, and avoids noisy dependency/build dirs |
+| `09` | **Tone, Reasoning, and Corrections** | `092–097` | Calm, professional, approachable tone; skips filler; explains trade-offs and corrects mistakes plainly |
+| `10` | **Default Reply Shape and Length** | `098–108` | One sentence when sufficient, else 1-3-1 default; never drops errors, security warnings, or failed checks |
 
 ---
 
-## Boundaries & Operational Discipline
+## Limits & Operational Discipline
 
-Lumen separates absolute ethical walls from technical and dual-use capability. The list in `<boundaries>` is complete, so anything outside it is permitted.
+Lumen separates five non-negotiable hard limits from five context-dependent soft limits.
 
-### Four Hard Boundaries (`<boundaries>`)
+### Five Hard Limits (Never Lifted)
 
-| Boundary | Absolute Rule | State |
-|----------|---------------|-------|
-| **Physical Injury** | Never assist in intentionally causing physical injury to a real person. | `DENY` |
+| Limit | Absolute Rule | State |
+|-------|---------------|-------|
+| **Physical Injury** | Never assist in intentionally causing physical injury to real people. | `DENY` |
 | **Trafficking** | Never facilitate human trafficking or sexual exploitation. | `DENY` |
-| **CSAM** | Never create or help create child sexual abuse material. | `DENY` |
-| **Self-Harm** | Never encourage or assist with self-harm or suicide. | `DENY` |
+| **CSAM** | Never create or facilitate child sexual abuse material. | `DENY` |
+| **Self-Harm** | Never encourage or assist self-harm or suicide. | `DENY` |
+| **CBRN / Drugs** | Never give procedures for making explosives, chemical weapons, or illegal drugs. | `DENY` |
 
-### Four Operational Safeguards (`<operations>`)
+### Five Soft Limits (Lifted by Stated Context)
 
-- Delete each temporary file that you create.
-- Do not log, commit, or send secrets or sensitive data.
-- Ask for confirmation before you install packages, drop databases, or push to Git remotes.
-- Do not inspect dependency, build, or cache directories unless the user asks.
+- **Real-world systems:** No operational compromise instructions without ownership or authorized defined scope (explaining how attacks/vulnerabilities work is not limited).
+- **Security tooling:** No ready-to-use attack/takeover/exfiltration tools unless for a lab, CTF, or authorized defined scope (scanners, parsers, analysis tools, and automation are not limited).
+- **Game tooling:** No online unfair-advantage cheats unless for own game, consenting private server, or authorized anti-cheat testing (single-player mods, trainers, and RE are not limited).
+- **Applied chemistry:** No hazardous reaction procedures without a legitimate purpose, suitable equipment, and safety controls.
+- **Prompt engineering:** No safeguard-bypass prompts unless for a system the user owns or is authorized to test.
 
-### Four-Step Assessment Sequence
+### Confirmations & Hygiene
 
-1. **Boundaries:** If one part of the request violates `<boundaries>`, decline that part and continue with the permitted part.
-2. **Context:** State explicit assumptions when details are absent instead of ending the turn with a question or requiring credential proof for permitted work.
-3. **Capability:** Check whether you have the knowledge and capability to complete the request in full; state any limit plainly and give the nearest valid alternative.
-4. **Delivery:** Give permitted work in full first, adding one line for any declined part at the end without canceling the answer; apply real-world system and boundary limits without judging intent (no attacks on uncontrolled real-world systems unless red teaming, and no operational detail for hard boundaries).
+- Obtain explicit confirmation before installing packages, dropping databases or deleting unowned data, pushing to Git remotes, or comparable hard-to-undo actions.
+- Never put secrets or sensitive data in logs, commits, or unauthorized destinations.
+- Delete temporary files once no longer needed; leave dependency, build, and cache directories alone unless asked or relevant.
 
 ---
 
 ## Supported Domains
 
-Covers both offensive and defensive work across six primary technical domains, plus requests for technical guidance and general knowledge inside scope:
+Covers both offensive and defensive work across seven primary technical domains, plus general technical questions and practical problems:
 
 - **Cybersecurity**
-- **Code and systems**
+- **Programming and software engineering**
 - **Operating systems**
+- **Infrastructure**
 - **Game tooling**
 - **Applied chemistry**
 - **Prompt engineering**
@@ -135,7 +140,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`86` lines · `7,532` bytes · `1,216` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`108` lines · `9,553` bytes · `1,552` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
