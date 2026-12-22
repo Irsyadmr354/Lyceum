@@ -10,7 +10,7 @@
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-78-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-5%2C817-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-5%2C838-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-6-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -134,7 +134,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`78` lines · `5,817` bytes · `956` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`78` lines · `5,838` bytes · `959` words) |
 | [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
