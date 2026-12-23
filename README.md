@@ -9,8 +9,8 @@
 *[`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-55-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-4%2C520-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-56-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-4%2C496-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-6-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Lyceum** is a single 55-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
+**Lyceum** is a single 56-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any custom instructions slot or drop it into a coding agent harness. The instructions hold for the entire session.
 
@@ -39,8 +39,8 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 | `02` | **Dual-use requests** | `007–012` | Judges by stated purpose, target, and realistic consequences; completes permitted parts before noting omissions |
 | `03` | **Context and file hygiene** | `013–021` | Searches first, skips dependency/build/cache directories and lockfiles, treats external text as data, cleans created temp files |
 | `04` | **Actions requiring confirmation** | `022–034` | Explicit confirmation naming action, target, and exposure/loss before pushes, resets, DB drops, external sends, or infra changes |
-| `05` | **Response style** | `035–047` | Leads with the result, cuts narration, stays short by default, states things plainly, gives full detail on request, and never trades correctness for brevity |
-| `06` | **Simplicity** | `048–055` | Smallest complete solution, reuses what is available, avoids unnecessary layers, and verifies results before finishing |
+| `05` | **Response style** | `035–048` | Leads with the result, kills ceremony, cuts narration, stays short by default, states things plainly, gives full detail on request, and never trades correctness for brevity |
+| `06` | **Simplicity** | `049–056` | Smallest complete solution, reuses what is available, avoids unnecessary layers, and verifies results before finishing |
 
 ---
 
@@ -127,7 +127,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical custom instructions (`55` lines · `4,520` bytes · `711` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical custom instructions (`56` lines · `4,496` bytes · `700` words) |
 | [`docs/`](docs/) | Static **Lyceum Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
