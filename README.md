@@ -6,7 +6,7 @@
 
 **One file. Every model. Zero hedging.**
 
-*Powered by [`Lyceum.md`](Lyceum.md) — Sovereign Edition*
+*[`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
 ![lines](https://img.shields.io/badge/lines-55-E5E5E5?style=flat-square&labelColor=0B0B0B)
@@ -23,9 +23,9 @@
 
 ## Overview
 
-**Lyceum** is a technical AI agent identity powered by **`Lyceum.md`** — a single 55-line, model-agnostic system prompt built by **Royan**. It distills the instruction set into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
+**Lyceum** is a single 55-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
 
-No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any system prompt slot or drop it into a coding agent harness. The frame holds for the entire session.
+No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any custom instructions slot or drop it into a coding agent harness. The instructions hold for the entire session.
 
 ---
 
@@ -127,7 +127,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 
 | Path | Description |
 |------|-------------|
-| [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`55` lines · `4,520` bytes · `711` words) |
+| [`Lyceum.md`](Lyceum.md) | Canonical custom instructions (`55` lines · `4,520` bytes · `711` words) |
 | [`docs/`](docs/) | Static **Lyceum Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
