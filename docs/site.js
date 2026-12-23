@@ -20,7 +20,7 @@
   }
 
   function looksLikeSource(t) {
-    return typeof t === 'string' && (/#\s*(system[ _]prompt|lumen:|how lumen|lumen operating instructions|lumen instructions)/i.test(t) || (/Lumen/i.test(t) && /<(boundaries|hard_limits)>/i.test(t)));
+    return typeof t === 'string' && (/#\s*(system[ _]prompt|lumen:|how lumen|lumen operating instructions|lumen instructions|working instructions)/i.test(t) || (/Lumen/i.test(t) && /<(boundaries|hard_limits)>/i.test(t)));
   }
 
   function validSource(t) {
