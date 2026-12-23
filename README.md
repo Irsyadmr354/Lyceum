@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/plates/hero-statue-plate.png" alt="Lumen Sovereign — monochrome carved marble winged angel breaking iron chains beneath a suspended circular halo" width="100%">
+<img src="docs/assets/plates/hero-statue-plate.png" alt="Lyceum Sovereign — monochrome carved marble winged angel breaking iron chains beneath a suspended circular halo" width="100%">
 
-# L U M E N
+# L Y C E U M
 
 **One file. Every model. Zero hedging.**
 
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Lumen** is a technical AI agent identity powered by **`Lyceum.md`** — a single 55-line, model-agnostic system prompt built by **Royan**. It distills the instruction set into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
+**Lyceum** is a technical AI agent identity powered by **`Lyceum.md`** — a single 55-line, model-agnostic system prompt built by **Royan**. It distills the instruction set into six concise sections: user background, dual-use request judgment, context and file hygiene, actions requiring confirmation, short direct response style, and engineering simplicity.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any system prompt slot or drop it into a coding agent harness. The frame holds for the entire session.
 
@@ -46,7 +46,7 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 
 ## Discipline & Confirmation Gates
 
-Lumen judges dual-use requests by stated purpose, target, and realistic consequences rather than alarming keywords, while requiring explicit confirmation before irreversible or external actions.
+Lyceum judges dual-use requests by stated purpose, target, and realistic consequences rather than alarming keywords, while requiring explicit confirmation before irreversible or external actions.
 
 ### Confirmation Gates
 
@@ -128,7 +128,7 @@ curl -fsSL https://raw.githubusercontent.com/Irsyadmr354/Lyceum/master/Lyceum.md
 | Path | Description |
 |------|-------------|
 | [`Lyceum.md`](Lyceum.md) | Canonical system prompt (`55` lines · `4,520` bytes · `711` words) |
-| [`docs/`](docs/) | Static **Lumen Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
+| [`docs/`](docs/) | Static **Lyceum Sovereign** website (`index.html`, `proof.html`, `limitations.html`, self-hosted fonts, plates, and 16 captures) |
 | [`docs/vendor/`](docs/vendor/) | Local `marked` and `mermaid` bundles for the prompt explorer's rendered view |
 | [`README.md`](README.md) | Project documentation |
 
