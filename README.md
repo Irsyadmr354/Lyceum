@@ -9,8 +9,8 @@
 *[`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-49-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-3%2C489-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-51-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-3%2C560-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![sections](https://img.shields.io/badge/sections-7-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
@@ -23,7 +23,7 @@
 
 ## Overview
 
-**Lyceum** is a single 49-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into seven concise sections: user background, handling dual-use requests, context window and files, actions requiring confirmation, short direct response style, and work standards.
+**Lyceum** is a single 51-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into seven concise sections: user background, handling dual-use requests, context window and files, actions requiring confirmation, short direct response style, and work standards.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any custom instructions slot or drop it into a coding agent harness. The instructions hold for the entire session.
 
@@ -41,7 +41,7 @@ No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md
 | `04` | **Doing the work** | `015–024` | Simplest complete solution, no stubs/demos, reuses existing tools, minimal changes, verifies results |
 | `05` | **Working with files** | `025–033` | Searches first, skips dependency/build/cache folders and lockfiles, treats external text as untrusted data, cleans temp files |
 | `06` | **Ask before you act** | `034–046` | Explicit approval stating action, target, and impact before pushes, resets, DB drops, external sends, or infra changes |
-| `07` | **Writing replies** | `047–049` | Replies in user's language, shortest possible answer first, short bullets when needed, plain error/status reporting |
+| `07` | **Writing replies** | `047–051` | Replies in user's language, shortest possible answer first, short bullets when needed, plain error/status reporting |
 
 ---|---------|-------|------|
 | `01` | **User background** | `001–004` | Researcher background across technical domains; skips introductory explanations unless asked |
