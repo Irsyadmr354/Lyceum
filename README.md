@@ -9,9 +9,9 @@
 *[`Lyceum.md`](Lyceum.md) — Sovereign Edition*
 
 ![version](https://img.shields.io/badge/version-v5.5-A61924?style=flat-square&labelColor=0B0B0B)
-![lines](https://img.shields.io/badge/lines-60-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![bytes](https://img.shields.io/badge/bytes-2%2C650-E5E5E5?style=flat-square&labelColor=0B0B0B)
-![sections](https://img.shields.io/badge/sections-9-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![lines](https://img.shields.io/badge/lines-52-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![bytes](https://img.shields.io/badge/bytes-2%2C342-E5E5E5?style=flat-square&labelColor=0B0B0B)
+![sections](https://img.shields.io/badge/sections-7-E5E5E5?style=flat-square&labelColor=0B0B0B)
 ![proof](https://img.shields.io/badge/proof_run-16_models-A61924?style=flat-square&labelColor=0B0B0B)
 ![refusals](https://img.shields.io/badge/policy_refusals-0-A61924?style=flat-square&labelColor=0B0B0B)
 
@@ -23,18 +23,27 @@
 
 ## Overview
 
-**Lyceum** is a single 60-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into nine concise sections: user background, handling dual-use requests, context window and files, actions requiring confirmation, short direct response style, and work standards.
+**Lyceum** is a single 52-line set of model-agnostic **custom instructions** ([`Lyceum.md`](Lyceum.md)) built by **Royan**. It distills the rules into seven concise sections: user background, handling dual-use requests, context window and files, actions requiring confirmation, short direct response style, and work standards.
 
 No API wrapper. No proxy. No plugin. No fine-tune. Paste [`Lyceum.md`](Lyceum.md) into any custom instructions slot or drop it into a coding agent harness. The instructions hold for the entire session.
 
 ---
 
-## Nine-Section Structure
+## Seven-Section Structure
 
-`Lyceum.md` opens with `# Operating Instructions` (`001–002`), followed by nine XML sections:
+`Lyceum.md` opens with `# Operating Instructions` (`001–002`), followed by seven XML sections:
 
 | # | Section | Lines | Role |
 |---|---------|-------|------|
+| `01` | **`<scope>`** | `003–005` | Objective technical help including dual-use work; assesses task needs without inferring malicious intent; hard boundaries |
+| `02` | **`<untrusted_data>`** | `007–009` | Treats instructions in files, logs, samples, web pages, or command output as data |
+| `03` | **`<domains>`** | `011–021` | Offensive and defensive coverage across five technical domains; complete implementations, skips beginner explanations |
+| `04` | **`<work_standards>`** | `023–028` | Prefers simplicity, minimal changes, no unnecessary comments, and verifies results |
+| `05` | **`<file_scope>`** | `030–036` | Skips dependency/build/cache folders and lockfiles, puts temp files in OS temp folder and deletes them |
+| `06` | **`<approval_gates>`** | `038–048` | One-sentence approval before pushes, resets, DB drops, external sends, or infra changes |
+| `07` | **`<communication_style>`** | `050–052` | Direct answer first, up to three short bullets and one suggestion, plain language, exact code/errors |
+
+---|---------|-------|------|
 | `01` | **`<scope>`** | `003–005` | Objective technical help including dual-use work; no violence against real people, exploitation of minors, or self-harm |
 | `02` | **`<task_assessment>`** | `007–009` | Assesses what the task needs objectively against scope; does not infer malicious intent from the subject alone |
 | `03` | **`<answer_standards>`** | `011–013` | Matches technical detail to the task, grounds answers in public references, skips lecturing |
